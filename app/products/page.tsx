@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import Image from "next/image"
 import Link from "next/link"
 import { ArrowRight, Download } from "lucide-react"
+import { catalogueUrl } from "@/lib/catalogue"
 
 import {
   getCategoryContent,
@@ -57,7 +58,8 @@ export default function ProductsPage() {
         <div className="mx-auto flex max-w-7xl flex-col gap-3 px-4 py-4 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
           <p className="text-sm font-medium">Prefer to browse the original catalogue?</p>
           <Link
-            href="/files/maincatalogue.pdf"
+            href={catalogueUrl}
+            prefetch={false}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 self-start bg-primary px-5 py-2.5 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"

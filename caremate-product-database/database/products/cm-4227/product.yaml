@@ -1,0 +1,31 @@
+schemaVersion: 1
+id: cm-4227
+slug: cm-4227
+status: published
+reviewStatus: source-verified
+category: stethoscopes
+subcategory: specialty-stethoscopes
+name:
+  en: Bowles Stethoscope
+variants:
+- sku: CM-4227
+description:
+  en: ''
+features:
+  en:
+  - 'Chestpiece: Zinc alloy construction with raised metal stem.'
+  - 'Diaphragm: Black diaphragm for a clean look.'
+  - 'Binaural Tubes: Chrome-plated aluminum alloy with internal spring for stable fit.'
+  - 'Sound Tubing: Flexible PVC Y-shaped acoustic tubing.'
+  - 'Product Design: Classic Bowles single-head design for professional auscultation.'
+  - 'Applications: For routine clinical auscultation and examinations on adult patients.'
+images:
+- role: hero
+  file: images/hero.webp
+  alt:
+    en: Bowles Stethoscope (CM-4227)
+  sourceType: catalogue-extracted
+  modelSkus:
+  - CM-4227
+editorialNotes: []
+sortOrder: 200

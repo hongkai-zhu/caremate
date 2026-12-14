@@ -1,6 +1,7 @@
 import "server-only"
 
-import productIndexSource from "@/public/caremate-product-database/database/generated/products-index.json"
+import productIndexSource from "@/caremate-product-database/database/generated/products-index.json"
+import type { ProductSearchEntry } from "@/lib/product-search"
 
 export type LocalizedText = {
   en?: string
@@ -91,25 +92,19 @@ const categoryContent: Record<
   stethoscopes: {
     eyebrow: "Auscultation",
     description:
-      "Find general, deluxe, pediatric, professional, teaching, and specialty stethoscopes across the Caremate range.",
+      "Compare single-head and double-head stethoscopes for adults, children, and newborns, including cardiology and disposable models.",
     featuredProductId: "cm-4146",
   },
   "blood-pressure-accessories": {
     eyebrow: "Parts & accessories",
     description:
-      "Browse cuffs, gauges, bladders, bulbs, valves, connectors, gauge guards, and carrying cases.",
-    featuredProductId: "nylon-calibrated-cuff-series",
-  },
-  "stethoscope-accessories": {
-    eyebrow: "Parts & accessories",
-    description:
-      "Explore replacement chestpieces, eartips, and protective covers for stethoscope systems.",
-    featuredProductId: "chestpiece-6719",
+      "Browse blood pressure cuffs, gauges, inflation bulbs, and single-tube and double-tube bladders.",
+    featuredProductId: "aneroid-cuff-6211-series",
   },
   "patient-care": {
     eyebrow: "Patient care",
     description:
-      "Browse pressure infusors, patient transfer aids, and pressure-relief products for patient-care settings.",
+      "Browse pressure infuser bags, patient transfer aids, and pressure-relief products.",
     featuredProductId: "cm-pi-pressure-infusor-series",
   },
 }
@@ -121,26 +116,17 @@ const subcategoryNames: Record<string, string> = {
   "emt-kits": "EMT Kits",
   "dvt-compression-sleeves": "DVT Compression Sleeves",
   "general-stethoscopes": "General Stethoscopes",
-  "deluxe-stethoscopes": "Deluxe Stethoscopes",
   "sprague-rappaport-stethoscopes": "Sprague Rappaport Stethoscopes",
   "specialty-stethoscopes": "Specialty Stethoscopes",
   "pediatric-stethoscopes": "Pediatric Stethoscopes",
   "professional-stethoscopes": "Professional Stethoscopes",
-  "teaching-stethoscopes": "Teaching Stethoscopes",
   "disposable-stethoscopes": "Disposable Stethoscopes",
   "blood-pressure-cuffs": "Blood Pressure Cuffs",
   gauges: "Gauges",
-  "gauge-guards": "Gauge Guards",
   bladders: "Bladders",
   "inflation-bulbs": "Inflation Bulbs",
-  valves: "Valves",
-  connectors: "Connectors",
-  "carrying-cases": "Carrying Cases",
-  "stethoscope-covers": "Stethoscope Covers",
-  chestpieces: "Chestpieces",
-  eartips: "Eartips",
   "pressure-relief": "Pressure Relief",
-  "pressure-infusors": "Pressure Infusors",
+  "pressure-infusors": "Pressure Infuser Bags",
   "patient-transfer": "Patient Transfer",
 }
 
@@ -240,6 +226,33 @@ export function getProductImageSrc(image: ProductImage) {
 
 export function getProductPath(product: Product) {
   return `/products/${product.category}/${product.subcategory}/${product.slug}`
+}
+
+export function getProductSearchEntries(): ProductSearchEntry[] {
+  return products.map((product) => {
+    const category = getCategory(product.category)
+    const image = getHeroImage(product)
+
+    return {
+      id: product.id,
+      name: product.name.en || product.name.zh || product.id,
+      category: category?.name.en || product.category,
+      skus: product.variants.map((variant) => variant.sku).filter(Boolean),
+      href: getProductPath(product),
+      image: image ? getProductImageSrc(image) : undefined,
+      keywords: [
+        product.name.zh,
+        category?.name.zh,
+        getSubcategoryName(product.subcategory),
+        ...Object.values(product.description),
+        ...Object.values(product.features).flat(),
+        ...product.variants.flatMap((variant) => [
+          variant.label?.en,
+          ...(variant.specifications?.en ?? []),
+        ]),
+      ].filter(Boolean).join(" "),
+    }
+  })
 }
 
 export function getSubcategoryPath(categoryId: string, subcategoryId: string) {

@@ -1,0 +1,35 @@
+schemaVersion: 1
+id: cm-4111c
+slug: cm-4111c
+status: published
+reviewStatus: source-verified
+category: stethoscopes
+subcategory: general-stethoscopes
+name:
+  en: Colorful Single-Head Stethoscope
+variants:
+- sku: CM-4111C
+  label:
+    en: Adult
+description:
+  en: ''
+features:
+  en:
+  - 'Chestpiece: Features a colorful single-head metal chestpiece design with a diameter of 46 mm and
+    an attractive appearance.'
+  - 'Sound Tubing: Equipped with a PVC Y-shaped acoustic tube matching the color of the chestpiece.'
+  - 'Binaural Tubes: Features a color-anodized binaural tube assembly, coordinated with the overall product
+    color.'
+  - 'Ear Tips: Optional ear tips matching the product color are available to maintain consistent overall
+    color coordination.'
+  - 'Applications: Suitable for routine clinical auscultation and medical examinations for adults.'
+images:
+- role: hero
+  file: images/hero.webp
+  alt:
+    en: Colorful Single-Head Stethoscope (CM-4111C)
+  sourceType: catalogue-extracted
+  modelSkus:
+  - CM-4111C
+editorialNotes: []
+sortOrder: 130

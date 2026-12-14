@@ -1,0 +1,131 @@
+{
+  "document": "Catalogue of Caremate20201201.pdf",
+  "pdfPages": [
+    2
+  ],
+  "cataloguePages": [
+    3
+  ],
+  "textExtraction": "Original PDF text layer, verified against the page layout.",
+  "notes": [],
+  "productId": "cm-1329a",
+  "imageSources": [
+    {
+      "pdfPage": 2,
+      "ordinal": 3,
+      "xref": 484544,
+      "sourcePixelDimensions": [
+        978,
+        1026
+      ],
+      "sourceNormalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-02_img-03_xref-484544.webp",
+      "productFile": "images/hero.webp",
+      "cropBoxPixels": [
+        140,
+        186,
+        859,
+        968
+      ],
+      "paddingPixels": 20,
+      "outputPixelDimensions": [
+        759,
+        822
+      ],
+      "modelSkus": [
+        "CM-1329A"
+      ]
+    },
+    {
+      "pdfPage": 2,
+      "ordinal": 7,
+      "xref": 484548,
+      "sourcePixelDimensions": [
+        456,
+        732
+      ],
+      "sourceNormalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-02_img-07_xref-484548.webp",
+      "productFile": "images/gallery-02.webp",
+      "cropBoxPixels": [
+        8,
+        11,
+        428,
+        717
+      ],
+      "paddingPixels": 18,
+      "outputPixelDimensions": [
+        456,
+        742
+      ],
+      "modelSkus": [
+        "CM-1329A"
+      ]
+    },
+    {
+      "pdfPage": 2,
+      "ordinal": 3,
+      "xref": 484544,
+      "sourcePixelDimensions": [
+        978,
+        1026
+      ],
+      "sourceNormalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-02_img-03_xref-484544.webp",
+      "productFile": "images/gallery-03.webp",
+      "excludeAdjacentXref": 484548,
+      "sourceClipPoints": [
+        379,
+        144,
+        509,
+        322
+      ],
+      "renderScale": 7,
+      "cropBoxPixels": [
+        154,
+        184,
+        765,
+        1195
+      ],
+      "paddingPixels": 25,
+      "outputPixelDimensions": [
+        661,
+        1061
+      ],
+      "modelSkus": [
+        "CM-1329A"
+      ]
+    },
+    {
+      "pdfPage": 2,
+      "ordinal": 4,
+      "xref": 484545,
+      "sourcePixelDimensions": [
+        53,
+        302
+      ],
+      "sourceNormalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-02_img-04_xref-484545.webp",
+      "productFile": "images/gallery-03.webp",
+      "excludeAdjacentXref": 484548,
+      "sourceClipPoints": [
+        379,
+        144,
+        509,
+        322
+      ],
+      "renderScale": 7,
+      "cropBoxPixels": [
+        154,
+        184,
+        765,
+        1195
+      ],
+      "paddingPixels": 25,
+      "outputPixelDimensions": [
+        661,
+        1061
+      ],
+      "modelSkus": [
+        "CM-1329A"
+      ]
+    }
+  ],
+  "sourceTextPolicy": "Shared content is stored once per family. Model-specific catalogue details are kept on their corresponding variants."
+}

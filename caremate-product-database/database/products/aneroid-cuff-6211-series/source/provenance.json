@@ -1,0 +1,59 @@
+{
+  "document": "Catalogue of Caremate20201201.pdf",
+  "pdfPages": [
+    6
+  ],
+  "cataloguePages": [
+    12
+  ],
+  "textExtraction": "Original PDF text layer, verified against the page layout.",
+  "notes": [],
+  "productId": "aneroid-cuff-6211-series",
+  "imageSources": [
+    {
+      "pdfPage": 6,
+      "ordinal": 3,
+      "xref": 472351,
+      "sourcePixelDimensions": [
+        374,
+        294
+      ],
+      "sourceNormalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-06_img-03_xref-472351.webp",
+      "productFile": "images/hero.webp",
+      "cropBoxPixels": [
+        0,
+        0,
+        374,
+        292
+      ],
+      "paddingPixels": 9,
+      "outputPixelDimensions": [
+        392,
+        310
+      ]
+    },
+    {
+      "pdfPage": 6,
+      "ordinal": 9,
+      "xref": 472357,
+      "sourcePixelDimensions": [
+        207,
+        138
+      ],
+      "sourceNormalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-06_img-09_xref-472357.webp",
+      "productFile": "images/gallery-02.webp",
+      "cropBoxPixels": [
+        0,
+        4,
+        207,
+        137
+      ],
+      "paddingPixels": 5,
+      "outputPixelDimensions": [
+        217,
+        143
+      ]
+    }
+  ],
+  "sourceTextPolicy": "Shared content is stored once per family. Model-specific catalogue details are kept on their corresponding variants."
+}

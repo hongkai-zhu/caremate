@@ -1,0 +1,1892 @@
+[
+  {
+    "pdfPage": 1,
+    "cataloguePages": [
+      1,
+      2
+    ],
+    "ordinal": 1,
+    "xref": 484531,
+    "smask": 0,
+    "pixelWidth": 698,
+    "pixelHeight": 692,
+    "bbox": [
+      986.21,
+      153.75,
+      1158.32,
+      324.37
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 698,
+    "normalizedPixelHeight": 692,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-01_img-01_xref-484531.webp",
+    "normalizedSha256": "052b22a56cb95daedc4db16635fea345fa4dfb035ec99feba9339ed6b01ea4bd",
+    "productIds": [
+      "cm-3410-3420"
+    ]
+  },
+  {
+    "pdfPage": 1,
+    "cataloguePages": [
+      1,
+      2
+    ],
+    "ordinal": 2,
+    "xref": 484532,
+    "smask": 0,
+    "pixelWidth": 688,
+    "pixelHeight": 485,
+    "bbox": [
+      646.67,
+      405.91,
+      822.97,
+      519.16
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 688,
+    "normalizedPixelHeight": 485,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-01_img-02_xref-484532.webp",
+    "normalizedSha256": "d772d3fdd3cdc2ee7c6cafbd99f62ca89077d8d3e21fc50e3f7945f0b2d7891e",
+    "productIds": [
+      "cm-3412-3422"
+    ]
+  },
+  {
+    "pdfPage": 1,
+    "cataloguePages": [
+      1,
+      2
+    ],
+    "ordinal": 3,
+    "xref": 484533,
+    "smask": 0,
+    "pixelWidth": 681,
+    "pixelHeight": 588,
+    "bbox": [
+      57.64,
+      379.78,
+      236.4,
+      534.13
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 681,
+    "normalizedPixelHeight": 588,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-01_img-03_xref-484533.webp",
+    "normalizedSha256": "3c459bf068e0255f1017dde9806b1b493487a699061c8ef7390a7907b11b05be",
+    "productIds": [
+      "cm-2621"
+    ]
+  },
+  {
+    "pdfPage": 1,
+    "cataloguePages": [
+      1,
+      2
+    ],
+    "ordinal": 4,
+    "xref": 484534,
+    "smask": 0,
+    "pixelWidth": 664,
+    "pixelHeight": 681,
+    "bbox": [
+      391.57,
+      147.36,
+      563.53,
+      307.96
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 664,
+    "normalizedPixelHeight": 681,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-01_img-04_xref-484534.webp",
+    "normalizedSha256": "af0757147e30c00bb37de7d2863a011bed57040610d45e500fba3fd62cdefba7",
+    "productIds": [
+      "cm-1222"
+    ]
+  },
+  {
+    "pdfPage": 1,
+    "cataloguePages": [
+      1,
+      2
+    ],
+    "ordinal": 5,
+    "xref": 484535,
+    "smask": 0,
+    "pixelWidth": 443,
+    "pixelHeight": 453,
+    "bbox": [
+      399.46,
+      598.48,
+      570.91,
+      773.8
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 443,
+    "normalizedPixelHeight": 453,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-01_img-05_xref-484535.webp",
+    "normalizedSha256": "69a4a2fd80dd25d9cf96e8933382b93132c05dae002e9a7d61300788aaa46d54",
+    "productIds": [
+      "cm-3413-3423"
+    ]
+  },
+  {
+    "pdfPage": 1,
+    "cataloguePages": [
+      1,
+      2
+    ],
+    "ordinal": 6,
+    "xref": 484536,
+    "smask": 484592,
+    "pixelWidth": 1192,
+    "pixelHeight": 1132,
+    "bbox": [
+      991.67,
+      600.48,
+      1157.23,
+      757.7
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 1192,
+    "normalizedPixelHeight": 1132,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-01_img-06_xref-484536.webp",
+    "normalizedSha256": "351eed031e548f2e4b9210127d68238f5b36b0aeea210c8a981cc4fdcc14ab6e",
+    "productIds": [
+      "cm-3003"
+    ]
+  },
+  {
+    "pdfPage": 1,
+    "cataloguePages": [
+      1,
+      2
+    ],
+    "ordinal": 7,
+    "xref": 484537,
+    "smask": 0,
+    "pixelWidth": 156,
+    "pixelHeight": 450,
+    "bbox": [
+      1004.37,
+      736.7,
+      1022.51,
+      789.26
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 156,
+    "normalizedPixelHeight": 450,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-01_img-07_xref-484537.webp",
+    "normalizedSha256": "7655f1362c62007b229d6ddca24d7c1a7cf222517f47d22ad88d4b8f52560169",
+    "productIds": [
+      "cm-3003"
+    ]
+  },
+  {
+    "pdfPage": 1,
+    "cataloguePages": [
+      1,
+      2
+    ],
+    "ordinal": 8,
+    "xref": 484538,
+    "smask": 0,
+    "pixelWidth": 273,
+    "pixelHeight": 114,
+    "bbox": [
+      1024.76,
+      731.02,
+      1056.59,
+      744.25
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 273,
+    "normalizedPixelHeight": 114,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-01_img-08_xref-484538.webp",
+    "normalizedSha256": "5cb601a92ea882049fada9f193371bc40be058dbdaff379dcf0e0b3de09f6b52",
+    "productIds": [
+      "cm-3003"
+    ]
+  },
+  {
+    "pdfPage": 2,
+    "cataloguePages": [
+      3,
+      4
+    ],
+    "ordinal": 1,
+    "xref": 484542,
+    "smask": 0,
+    "pixelWidth": 243,
+    "pixelHeight": 288,
+    "bbox": [
+      1006.48,
+      166.67,
+      1140.96,
+      326.1
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 243,
+    "normalizedPixelHeight": 288,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-02_img-01_xref-484542.webp",
+    "normalizedSha256": "689fbb3026a3959985ddd3867fbad2d1ff4d50ac3a7ff912aa2cadbd917f4f15",
+    "productIds": [
+      "cm-1329b"
+    ]
+  },
+  {
+    "pdfPage": 2,
+    "cataloguePages": [
+      3,
+      4
+    ],
+    "ordinal": 2,
+    "xref": 484543,
+    "smask": 0,
+    "pixelWidth": 225,
+    "pixelHeight": 328,
+    "bbox": [
+      997.51,
+      578.2,
+      1143.14,
+      789.82
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 225,
+    "normalizedPixelHeight": 328,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-02_img-02_xref-484543.webp",
+    "normalizedSha256": "c791c6464620090bf6cef163e3026dcb166fbf6df6f2965e0a4ba47505d91358",
+    "productIds": [
+      "cm-3212-50"
+    ]
+  },
+  {
+    "pdfPage": 2,
+    "cataloguePages": [
+      3,
+      4
+    ],
+    "ordinal": 3,
+    "xref": 484544,
+    "smask": 484589,
+    "pixelWidth": 978,
+    "pixelHeight": 1026,
+    "bbox": [
+      384.05,
+      147.74,
+      502.71,
+      272.22
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 978,
+    "normalizedPixelHeight": 1026,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-02_img-03_xref-484544.webp",
+    "normalizedSha256": "9e24e994261148ed18d74bc90e12bb03eb906db0b4857441668f046d634fb2bf",
+    "productIds": [
+      "cm-1329a"
+    ]
+  },
+  {
+    "pdfPage": 2,
+    "cataloguePages": [
+      3,
+      4
+    ],
+    "ordinal": 4,
+    "xref": 484545,
+    "smask": 484590,
+    "pixelWidth": 53,
+    "pixelHeight": 302,
+    "bbox": [
+      440.19,
+      265.31,
+      449.33,
+      317.38
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 53,
+    "normalizedPixelHeight": 302,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-02_img-04_xref-484545.webp",
+    "normalizedSha256": "4241120328855b36960da3b0c10ba27fe4143c30cf54290e2e75a25d9a68dc43",
+    "productIds": [
+      "cm-1329a"
+    ]
+  },
+  {
+    "pdfPage": 2,
+    "cataloguePages": [
+      3,
+      4
+    ],
+    "ordinal": 5,
+    "xref": 484546,
+    "smask": 484591,
+    "pixelWidth": 1279,
+    "pixelHeight": 1706,
+    "bbox": [
+      8.69,
+      399.47,
+      288.78,
+      773.08
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 1279,
+    "normalizedPixelHeight": 1706,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-02_img-05_xref-484546.webp",
+    "normalizedSha256": "aab26e1188680c7bb31600e2b206edc8c2991b70c57c6294db9f9fd0fd0c091e",
+    "productIds": [
+      "cm-1013"
+    ]
+  },
+  {
+    "pdfPage": 2,
+    "cataloguePages": [
+      3,
+      4
+    ],
+    "ordinal": 6,
+    "xref": 484547,
+    "smask": 0,
+    "pixelWidth": 381,
+    "pixelHeight": 518,
+    "bbox": [
+      670.24,
+      368.04,
+      792.24,
+      533.98
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 381,
+    "normalizedPixelHeight": 518,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-02_img-06_xref-484547.webp",
+    "normalizedSha256": "51ce3bba8f403a3ac859e292f5177d2e94704798f2f296fa00c051e2a4be8dba",
+    "productIds": [
+      "cm-3214-5"
+    ]
+  },
+  {
+    "pdfPage": 2,
+    "cataloguePages": [
+      3,
+      4
+    ],
+    "ordinal": 7,
+    "xref": 484548,
+    "smask": 0,
+    "pixelWidth": 456,
+    "pixelHeight": 732,
+    "bbox": [
+      481.32,
+      264.52,
+      549.56,
+      374.08
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 456,
+    "normalizedPixelHeight": 732,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-02_img-07_xref-484548.webp",
+    "normalizedSha256": "8e64d2e61b241d6ed070ba81264eaa6611a4100109f0846e9a07c984962e28d8",
+    "productIds": [
+      "cm-1329a"
+    ]
+  },
+  {
+    "pdfPage": 3,
+    "cataloguePages": [
+      5,
+      6
+    ],
+    "ordinal": 1,
+    "xref": 484552,
+    "smask": 0,
+    "pixelWidth": 421,
+    "pixelHeight": 558,
+    "bbox": [
+      1017.96,
+      341.24,
+      1135.81,
+      497.43
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 421,
+    "normalizedPixelHeight": 558,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-03_img-01_xref-484552.webp",
+    "normalizedSha256": "74af852124d4fb6403841a8aecd4abd601cd380061dea187930e4a1049c2ce48",
+    "productIds": [
+      "cm-4113c"
+    ]
+  },
+  {
+    "pdfPage": 3,
+    "cataloguePages": [
+      5,
+      6
+    ],
+    "ordinal": 2,
+    "xref": 484553,
+    "smask": 0,
+    "pixelWidth": 512,
+    "pixelHeight": 509,
+    "bbox": [
+      1004.81,
+      178.83,
+      1144.63,
+      317.84
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 512,
+    "normalizedPixelHeight": 509,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-03_img-02_xref-484553.webp",
+    "normalizedSha256": "149d5392d588e5f44900396862d0289a53c4d3dc78a60148b682ed1c80f6f223",
+    "productIds": [
+      "cm-4113-4213"
+    ]
+  },
+  {
+    "pdfPage": 3,
+    "cataloguePages": [
+      5,
+      6
+    ],
+    "ordinal": 3,
+    "xref": 484554,
+    "smask": 0,
+    "pixelWidth": 500,
+    "pixelHeight": 537,
+    "bbox": [
+      404.27,
+      342.85,
+      548.2,
+      497.43
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 500,
+    "normalizedPixelHeight": 537,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-03_img-03_xref-484554.webp",
+    "normalizedSha256": "49c6f6fdeca57f84c0ecd6d773ab4a6376c63bbfb4ee1807d5af161d484063ef",
+    "productIds": [
+      "cm-4111c"
+    ]
+  },
+  {
+    "pdfPage": 3,
+    "cataloguePages": [
+      5,
+      6
+    ],
+    "ordinal": 4,
+    "xref": 484555,
+    "smask": 0,
+    "pixelWidth": 558,
+    "pixelHeight": 479,
+    "bbox": [
+      400.75,
+      178.83,
+      551.73,
+      308.43
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 558,
+    "normalizedPixelHeight": 479,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-03_img-04_xref-484555.webp",
+    "normalizedSha256": "ccdc64ed995c0abf58b2d20547010c0a0bea7e47092943c7084171ba1148c923",
+    "productIds": [
+      "cm-4111-4211"
+    ]
+  },
+  {
+    "pdfPage": 3,
+    "cataloguePages": [
+      5,
+      6
+    ],
+    "ordinal": 5,
+    "xref": 484556,
+    "smask": 0,
+    "pixelWidth": 421,
+    "pixelHeight": 414,
+    "bbox": [
+      661.05,
+      575.57,
+      823.12,
+      734.95
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 421,
+    "normalizedPixelHeight": 414,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-03_img-05_xref-484556.webp",
+    "normalizedSha256": "a8e39a45d4391f7ed2ee3123f4435c6fa89ec808a9f10b58df43fa140d05d1a5",
+    "productIds": [
+      "cm-4318"
+    ]
+  },
+  {
+    "pdfPage": 3,
+    "cataloguePages": [
+      5,
+      6
+    ],
+    "ordinal": 6,
+    "xref": 484557,
+    "smask": 0,
+    "pixelWidth": 403,
+    "pixelHeight": 452,
+    "bbox": [
+      73.17,
+      563.57,
+      231.44,
+      741.09
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 403,
+    "normalizedPixelHeight": 452,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-03_img-06_xref-484557.webp",
+    "normalizedSha256": "aa67b52fa21dcbd5964c920291e4b6b0e66abf37ed59f8918ded77d39f1ade25",
+    "productIds": [
+      "cm-4100-series"
+    ]
+  },
+  {
+    "pdfPage": 4,
+    "cataloguePages": [
+      7,
+      8
+    ],
+    "ordinal": 1,
+    "xref": 484561,
+    "smask": 0,
+    "pixelWidth": 480,
+    "pixelHeight": 580,
+    "bbox": [
+      1008.12,
+      142.38,
+      1124.97,
+      285.6
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 480,
+    "normalizedPixelHeight": 580,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-04_img-01_xref-484561.webp",
+    "normalizedSha256": "b2265d627209a011acc493cec0bb913da55e93c91a1308cc0efe65613bdf4c57",
+    "productIds": [
+      "cm-4136"
+    ]
+  },
+  {
+    "pdfPage": 4,
+    "cataloguePages": [
+      7,
+      8
+    ],
+    "ordinal": 2,
+    "xref": 484562,
+    "smask": 0,
+    "pixelWidth": 516,
+    "pixelHeight": 447,
+    "bbox": [
+      75.66,
+      412.54,
+      228.95,
+      553.34
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 516,
+    "normalizedPixelHeight": 447,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-04_img-02_xref-484562.webp",
+    "normalizedSha256": "5564f3c4b5fe292ca04e1fe618b09beef5909bf4ee286f0edeafe9c1a7124623",
+    "productIds": [
+      "cm-4146"
+    ]
+  },
+  {
+    "pdfPage": 4,
+    "cataloguePages": [
+      7,
+      8
+    ],
+    "ordinal": 3,
+    "xref": 484563,
+    "smask": 0,
+    "pixelWidth": 536,
+    "pixelHeight": 537,
+    "bbox": [
+      396.98,
+      145.36,
+      545.91,
+      299.06
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 536,
+    "normalizedPixelHeight": 537,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-04_img-03_xref-484563.webp",
+    "normalizedSha256": "471613ed301c7216cae6cb0f544c6449caab00edf7d80159364a7cea1ee179cd",
+    "productIds": [
+      "cm-4158"
+    ]
+  },
+  {
+    "pdfPage": 4,
+    "cataloguePages": [
+      7,
+      8
+    ],
+    "ordinal": 4,
+    "xref": 484564,
+    "smask": 0,
+    "pixelWidth": 256,
+    "pixelHeight": 134,
+    "bbox": [
+      417.9,
+      305.11,
+      545.91,
+      372.12
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 256,
+    "normalizedPixelHeight": 134,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-04_img-04_xref-484564.webp",
+    "normalizedSha256": "058868ff5a5a89633cef51b3a40a9a1b9470662c6a335d149babbd0405921a27",
+    "productIds": [
+      "cm-4158"
+    ]
+  },
+  {
+    "pdfPage": 4,
+    "cataloguePages": [
+      7,
+      8
+    ],
+    "ordinal": 5,
+    "xref": 484565,
+    "smask": 0,
+    "pixelWidth": 264,
+    "pixelHeight": 131,
+    "bbox": [
+      91.88,
+      563.94,
+      212.73,
+      623.9
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 264,
+    "normalizedPixelHeight": 131,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-04_img-05_xref-484565.webp",
+    "normalizedSha256": "22e754eb9047dcc683e9a4a286dd05ac36078e72085e1c72e6ddb63b601e9223",
+    "productIds": [
+      "cm-4146"
+    ]
+  },
+  {
+    "pdfPage": 4,
+    "cataloguePages": [
+      7,
+      8
+    ],
+    "ordinal": 6,
+    "xref": 484566,
+    "smask": 0,
+    "pixelWidth": 299,
+    "pixelHeight": 156,
+    "bbox": [
+      1005.32,
+      291.59,
+      1142.12,
+      362.97
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 299,
+    "normalizedPixelHeight": 156,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-04_img-06_xref-484566.webp",
+    "normalizedSha256": "4ba0fc6d0d8ed4e2327c642ba047b655dab0cba31190247753b90f718b6b2c4f",
+    "productIds": [
+      "cm-4136"
+    ]
+  },
+  {
+    "pdfPage": 4,
+    "cataloguePages": [
+      7,
+      8
+    ],
+    "ordinal": 7,
+    "xref": 484567,
+    "smask": 0,
+    "pixelWidth": 578,
+    "pixelHeight": 491,
+    "bbox": [
+      671.32,
+      378.59,
+      804.07,
+      491.44
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 578,
+    "normalizedPixelHeight": 491,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-04_img-07_xref-484567.webp",
+    "normalizedSha256": "eea44a16db616572e79290bb1c05e40064485386df14e58f65cc00f83036a944",
+    "productIds": [
+      "cm-4236"
+    ]
+  },
+  {
+    "pdfPage": 4,
+    "cataloguePages": [
+      7,
+      8
+    ],
+    "ordinal": 8,
+    "xref": 484568,
+    "smask": 0,
+    "pixelWidth": 284,
+    "pixelHeight": 148,
+    "bbox": [
+      679.66,
+      498.05,
+      804.5,
+      563.25
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 284,
+    "normalizedPixelHeight": 148,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-04_img-08_xref-484568.webp",
+    "normalizedSha256": "75808c63ba72262395fc084e799412510819cc5453b2fcb0f4ea1ec0100a5762",
+    "productIds": [
+      "cm-4236"
+    ]
+  },
+  {
+    "pdfPage": 4,
+    "cataloguePages": [
+      7,
+      8
+    ],
+    "ordinal": 9,
+    "xref": 484569,
+    "smask": 0,
+    "pixelWidth": 538,
+    "pixelHeight": 505,
+    "bbox": [
+      988.9,
+      625.9,
+      1145.31,
+      772.71
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 538,
+    "normalizedPixelHeight": 505,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-04_img-09_xref-484569.webp",
+    "normalizedSha256": "b5eba226a4419a2e93a237a49c110cb7e5612c57a4d4e84d93bdbf16c8d0a818",
+    "productIds": [
+      "cm-4252"
+    ]
+  },
+  {
+    "pdfPage": 4,
+    "cataloguePages": [
+      7,
+      8
+    ],
+    "ordinal": 10,
+    "xref": 484570,
+    "smask": 0,
+    "pixelWidth": 496,
+    "pixelHeight": 579,
+    "bbox": [
+      407.32,
+      647.5,
+      531.81,
+      792.82
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 496,
+    "normalizedPixelHeight": 579,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-04_img-10_xref-484570.webp",
+    "normalizedSha256": "34f0976ad9dd2204f5a05a6c5ead688691b853c46e965c72289c690d5cd9c9ed",
+    "productIds": [
+      "cm-4227"
+    ]
+  },
+  {
+    "pdfPage": 5,
+    "cataloguePages": [
+      9,
+      10
+    ],
+    "ordinal": 1,
+    "xref": 484574,
+    "smask": 0,
+    "pixelWidth": 1904,
+    "pixelHeight": 1755,
+    "bbox": [
+      650.27,
+      458.44,
+      798.26,
+      588.25
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 1904,
+    "normalizedPixelHeight": 1755,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-05_img-01_xref-484574.webp",
+    "normalizedSha256": "bbade1a8a1547fe676b13485a744e9d49d6e1bde4389b6822807a8856301afab",
+    "productIds": [
+      "pvc-bladder-6111-series"
+    ]
+  },
+  {
+    "pdfPage": 5,
+    "cataloguePages": [
+      9,
+      10
+    ],
+    "ordinal": 2,
+    "xref": 484575,
+    "smask": 484584,
+    "pixelWidth": 1260,
+    "pixelHeight": 1836,
+    "bbox": [
+      158.43,
+      198.26,
+      232.65,
+      308.68
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 1260,
+    "normalizedPixelHeight": 1836,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-05_img-02_xref-484575.webp",
+    "normalizedSha256": "c67849922c52f19bba047216397bf0d28fd14666ebf6e1feadff8cc8cbe94ec2",
+    "productIds": [
+      "gauge-6011"
+    ]
+  },
+  {
+    "pdfPage": 5,
+    "cataloguePages": [
+      9,
+      10
+    ],
+    "ordinal": 3,
+    "xref": 484576,
+    "smask": 484585,
+    "pixelWidth": 1101,
+    "pixelHeight": 1494,
+    "bbox": [
+      49.65,
+      163.29,
+      155.43,
+      306.84
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 1101,
+    "normalizedPixelHeight": 1494,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-05_img-03_xref-484576.webp",
+    "normalizedSha256": "77ddd5e859f77b0708285aca48672426a4ea4546bb632ccbcf4fc45ed60307ae",
+    "productIds": [
+      "gauge-6011"
+    ]
+  },
+  {
+    "pdfPage": 5,
+    "cataloguePages": [
+      9,
+      10
+    ],
+    "ordinal": 4,
+    "xref": 484577,
+    "smask": 484586,
+    "pixelWidth": 1149,
+    "pixelHeight": 1281,
+    "bbox": [
+      1031.85,
+      271.4,
+      1153.65,
+      392.13
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 1149,
+    "normalizedPixelHeight": 1281,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-05_img-04_xref-484577.webp",
+    "normalizedSha256": "f9684d1bf008f482b753c6a6e6d94f1221a7415f7560a16c7e427ce3234d0f2b",
+    "productIds": [
+      "bulb-6414"
+    ]
+  },
+  {
+    "pdfPage": 5,
+    "cataloguePages": [
+      9,
+      10
+    ],
+    "ordinal": 5,
+    "xref": 484578,
+    "smask": 484587,
+    "pixelWidth": 635,
+    "pixelHeight": 1041,
+    "bbox": [
+      688.64,
+      149.13,
+      759.89,
+      265.93
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 635,
+    "normalizedPixelHeight": 1041,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-05_img-05_xref-484578.webp",
+    "normalizedSha256": "5ec2235cf6aec805ee609fa87e74cf14e830ab6aabfe79aed39e17c2d3c45f44",
+    "productIds": [
+      "bulb-6413"
+    ]
+  },
+  {
+    "pdfPage": 5,
+    "cataloguePages": [
+      9,
+      10
+    ],
+    "ordinal": 6,
+    "xref": 484579,
+    "smask": 0,
+    "pixelWidth": 1209,
+    "pixelHeight": 1539,
+    "bbox": [
+      1039.28,
+      627.42,
+      1148.65,
+      749.22
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 1209,
+    "normalizedPixelHeight": 1539,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-05_img-06_xref-484579.webp",
+    "normalizedSha256": "903574f1f176a20aa65283141a738f486bf4adc0f86b87fb73ec278ee61544ef",
+    "productIds": [
+      "pvc-bladder-6121-series"
+    ]
+  },
+  {
+    "pdfPage": 5,
+    "cataloguePages": [
+      9,
+      10
+    ],
+    "ordinal": 7,
+    "xref": 484580,
+    "smask": 484588,
+    "pixelWidth": 1047,
+    "pixelHeight": 1436,
+    "bbox": [
+      421.45,
+      337.68,
+      545.64,
+      508.01
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 1047,
+    "normalizedPixelHeight": 1436,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-05_img-07_xref-484580.webp",
+    "normalizedSha256": "8cd9c9ab87e12b21ea456993a0d7504f22bbed2fe8c708e9e000d6cb9a4b1499",
+    "productIds": [
+      "gauge-6017"
+    ]
+  },
+  {
+    "pdfPage": 5,
+    "cataloguePages": [
+      9,
+      10
+    ],
+    "ordinal": 8,
+    "xref": 484581,
+    "smask": 0,
+    "pixelWidth": 113,
+    "pixelHeight": 202,
+    "bbox": [
+      448.45,
+      676.85,
+      513.32,
+      792.82
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 113,
+    "normalizedPixelHeight": 202,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-05_img-08_xref-484581.webp",
+    "normalizedSha256": "63d0fcc915dc7a6eeafe4c0c174d47597210e246c8093a68bd72947456a4e037",
+    "productIds": [
+      "bulb-6412"
+    ]
+  },
+  {
+    "pdfPage": 5,
+    "cataloguePages": [
+      9,
+      10
+    ],
+    "ordinal": 9,
+    "xref": 484582,
+    "smask": 0,
+    "pixelWidth": 118,
+    "pixelHeight": 202,
+    "bbox": [
+      76.92,
+      522.76,
+      156.91,
+      659.68
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 118,
+    "normalizedPixelHeight": 202,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-05_img-09_xref-484582.webp",
+    "normalizedSha256": "2c7e63c1b0122a6a2d35ea6bf20e0879997fb6e36b5c6a102f8549453ef8410e",
+    "productIds": [
+      "bulb-6411"
+    ]
+  },
+  {
+    "pdfPage": 6,
+    "cataloguePages": [
+      11,
+      12
+    ],
+    "ordinal": 1,
+    "xref": 472349,
+    "smask": 0,
+    "pixelWidth": 186,
+    "pixelHeight": 107,
+    "bbox": [
+      71.98,
+      212.43,
+      180.17,
+      281.15
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 186,
+    "normalizedPixelHeight": 107,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-06_img-01_xref-472349.webp",
+    "normalizedSha256": "5c1121b16d622b647c9260c7ac0a5f861ff642626875ff2dfe8d8fa84c35b668",
+    "productIds": [
+      "latex-bladder-series"
+    ]
+  },
+  {
+    "pdfPage": 6,
+    "cataloguePages": [
+      11,
+      12
+    ],
+    "ordinal": 2,
+    "xref": 472350,
+    "smask": 0,
+    "pixelWidth": 200,
+    "pixelHeight": 117,
+    "bbox": [
+      444.15,
+      380.16,
+      561.78,
+      459.02
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 200,
+    "normalizedPixelHeight": 117,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-06_img-02_xref-472350.webp",
+    "normalizedSha256": "798f58de99815b1c1cf968e7aae727522dd4f76b7aca951031de38753a7b2341",
+    "productIds": [
+      "latex-bladder-6161-series"
+    ]
+  },
+  {
+    "pdfPage": 6,
+    "cataloguePages": [
+      11,
+      12
+    ],
+    "ordinal": 3,
+    "xref": 472351,
+    "smask": 0,
+    "pixelWidth": 374,
+    "pixelHeight": 294,
+    "bbox": [
+      666.11,
+      148.07,
+      782.64,
+      239.64
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 374,
+    "normalizedPixelHeight": 294,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-06_img-03_xref-472351.webp",
+    "normalizedSha256": "fb5615d4bc95b8515412f88ee2a0f25e83426ca626789727a6c09cb4f2429007",
+    "productIds": [
+      "aneroid-cuff-6211-series"
+    ]
+  },
+  {
+    "pdfPage": 6,
+    "cataloguePages": [
+      11,
+      12
+    ],
+    "ordinal": 4,
+    "xref": 472352,
+    "smask": 0,
+    "pixelWidth": 379,
+    "pixelHeight": 121,
+    "bbox": [
+      654.01,
+      527.26,
+      822.87,
+      581.36
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 379,
+    "normalizedPixelHeight": 121,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-06_img-04_xref-472352.webp",
+    "normalizedSha256": "b689a5163e4de7088ee2cce738686dfac322feab256f244b78972ad939e31147",
+    "productIds": [
+      "cuff-6281"
+    ]
+  },
+  {
+    "pdfPage": 6,
+    "cataloguePages": [
+      11,
+      12
+    ],
+    "ordinal": 5,
+    "xref": 472353,
+    "smask": 0,
+    "pixelWidth": 402,
+    "pixelHeight": 139,
+    "bbox": [
+      988.7,
+      686.14,
+      1151.97,
+      742.44
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 402,
+    "normalizedPixelHeight": 139,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-06_img-05_xref-472353.webp",
+    "normalizedSha256": "b7fa9ef701ab11671f2e7e41cb3d68511edf58b18e8bb1ebc060b5eb724b469f",
+    "productIds": [
+      "cuff-6283"
+    ]
+  },
+  {
+    "pdfPage": 6,
+    "cataloguePages": [
+      11,
+      12
+    ],
+    "ordinal": 6,
+    "xref": 472354,
+    "smask": 0,
+    "pixelWidth": 384,
+    "pixelHeight": 134,
+    "bbox": [
+      990.59,
+      365.48,
+      1158.91,
+      423.59
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 384,
+    "normalizedPixelHeight": 134,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-06_img-06_xref-472354.webp",
+    "normalizedSha256": "a301c832fb4ff22fcc4fdc3c94525323d52c3a7c39f7fcb8ae47302268929415",
+    "productIds": [
+      "cuff-6280"
+    ]
+  },
+  {
+    "pdfPage": 6,
+    "cataloguePages": [
+      11,
+      12
+    ],
+    "ordinal": 7,
+    "xref": 472355,
+    "smask": 484527,
+    "pixelWidth": 1323,
+    "pixelHeight": 1442,
+    "bbox": [
+      58.63,
+      519.73,
+      189.43,
+      646.19
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 1323,
+    "normalizedPixelHeight": 1442,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-06_img-07_xref-472355.webp",
+    "normalizedSha256": "bb59dfc75a7b138e3044d8f96123393d608551c505d8b0b84523768222dfc843",
+    "productIds": [
+      "latex-bladder-6145"
+    ]
+  },
+  {
+    "pdfPage": 6,
+    "cataloguePages": [
+      11,
+      12
+    ],
+    "ordinal": 8,
+    "xref": 472356,
+    "smask": 484528,
+    "pixelWidth": 1760,
+    "pixelHeight": 1344,
+    "bbox": [
+      403.91,
+      671.06,
+      557.93,
+      788.67
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 1760,
+    "normalizedPixelHeight": 1344,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-06_img-08_xref-472356.webp",
+    "normalizedSha256": "cd2eb96566ca79fff1b70e660bd98666fdde06e453ec401559d21ec70ffb57c9",
+    "productIds": [
+      "single-patient-blood-pressure-cuff-6175"
+    ]
+  },
+  {
+    "pdfPage": 6,
+    "cataloguePages": [
+      11,
+      12
+    ],
+    "ordinal": 9,
+    "xref": 472357,
+    "smask": 0,
+    "pixelWidth": 207,
+    "pixelHeight": 138,
+    "bbox": [
+      722.31,
+      243.08,
+      797.15,
+      292.83
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 207,
+    "normalizedPixelHeight": 138,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-06_img-09_xref-472357.webp",
+    "normalizedSha256": "19cce3422d715805b979d672644910e4e4c80e9b77abb7d5d96856a162fc45d4",
+    "productIds": [
+      "aneroid-cuff-6211-series"
+    ]
+  },
+  {
+    "pdfPage": 7,
+    "cataloguePages": [
+      13,
+      14
+    ],
+    "ordinal": 1,
+    "xref": 472361,
+    "smask": 0,
+    "pixelWidth": 9210,
+    "pixelHeight": 6617,
+    "bbox": [
+      850.92,
+      367.57,
+      1091.77,
+      540.61
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 2400,
+    "normalizedPixelHeight": 1724,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-07_img-01_xref-472361.webp",
+    "normalizedSha256": "507878dce313b877d4a08cfe609f47e09e527798ac8d04b757750ee627891634",
+    "productIds": [
+      "disposable-blood-pressure-cuff"
+    ]
+  },
+  {
+    "pdfPage": 7,
+    "cataloguePages": [
+      13,
+      14
+    ],
+    "ordinal": 2,
+    "xref": 472362,
+    "smask": 0,
+    "pixelWidth": 1221,
+    "pixelHeight": 729,
+    "bbox": [
+      679.51,
+      189.93,
+      993.48,
+      377.39
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 1221,
+    "normalizedPixelHeight": 729,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-07_img-02_xref-472362.webp",
+    "normalizedSha256": "116c108c48f075817ff406f1ed7d9d2507e194748d3a75cdc3fdde8c14f0c2c5",
+    "productIds": [
+      "disposable-blood-pressure-cuff"
+    ]
+  },
+  {
+    "pdfPage": 7,
+    "cataloguePages": [
+      13,
+      14
+    ],
+    "ordinal": 3,
+    "xref": 472363,
+    "smask": 484524,
+    "pixelWidth": 2752,
+    "pixelHeight": 3816,
+    "bbox": [
+      64.82,
+      191.98,
+      210.1,
+      393.42
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 1731,
+    "normalizedPixelHeight": 2400,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-07_img-03_xref-472363.webp",
+    "normalizedSha256": "a141fae51c5609ccd740dac80f8e4129e68ee8af83749755f782a8a3612c8788",
+    "productIds": [
+      "cm-pi-pressure-infusor-series"
+    ]
+  },
+  {
+    "pdfPage": 7,
+    "cataloguePages": [
+      13,
+      14
+    ],
+    "ordinal": 4,
+    "xref": 472364,
+    "smask": 484525,
+    "pixelWidth": 935,
+    "pixelHeight": 1339,
+    "bbox": [
+      176.34,
+      194.88,
+      369.97,
+      472.17
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 935,
+    "normalizedPixelHeight": 1339,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-07_img-04_xref-472364.webp",
+    "normalizedSha256": "ab5ee9f2a53d8e350e0d555735bd3bbb8c11176735b8d27c3744fa718fe411d4",
+    "productIds": [
+      "cm-pi-pressure-infusor-series"
+    ]
+  },
+  {
+    "pdfPage": 7,
+    "cataloguePages": [
+      13,
+      14
+    ],
+    "ordinal": 5,
+    "xref": 472365,
+    "smask": 484526,
+    "pixelWidth": 1792,
+    "pixelHeight": 2496,
+    "bbox": [
+      337.6,
+      187.99,
+      573.99,
+      522.93
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 1723,
+    "normalizedPixelHeight": 2400,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-07_img-05_xref-472365.webp",
+    "normalizedSha256": "9ca589470855a7a62aff15604755509a0ced43faf3304e9a0c4be003d5ab0cde",
+    "productIds": [
+      "cm-pi-pressure-infusor-series"
+    ]
+  },
+  {
+    "pdfPage": 8,
+    "cataloguePages": [
+      15,
+      16
+    ],
+    "ordinal": 1,
+    "xref": 472369,
+    "smask": 0,
+    "pixelWidth": 850,
+    "pixelHeight": 850,
+    "bbox": [
+      159.08,
+      201.03,
+      483.28,
+      525.23
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 850,
+    "normalizedPixelHeight": 850,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-08_img-01_xref-472369.webp",
+    "normalizedSha256": "88f3a898613c9e6986fef4ffaaa2be30629979ebc2bad53a1d4b0ab96cf57c75",
+    "productIds": [
+      "cm-fw-series"
+    ]
+  },
+  {
+    "pdfPage": 8,
+    "cataloguePages": [
+      15,
+      16
+    ],
+    "ordinal": 2,
+    "xref": 472370,
+    "smask": 484522,
+    "pixelWidth": 6720,
+    "pixelHeight": 7700,
+    "bbox": [
+      830.07,
+      175.9,
+      1169.32,
+      553.43
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 2095,
+    "normalizedPixelHeight": 2400,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-08_img-02_xref-472370.webp",
+    "normalizedSha256": "1b0fbc2a09891200937d4b0730751240eec8e82a9c0b3ca789987a8556abdaae",
+    "productIds": [
+      "cm-dvt-series"
+    ]
+  },
+  {
+    "pdfPage": 8,
+    "cataloguePages": [
+      15,
+      16
+    ],
+    "ordinal": 3,
+    "xref": 472371,
+    "smask": 484523,
+    "pixelWidth": 1280,
+    "pixelHeight": 1467,
+    "bbox": [
+      591.64,
+      164.71,
+      960.28,
+      577.35
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 1280,
+    "normalizedPixelHeight": 1467,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-08_img-03_xref-472371.webp",
+    "normalizedSha256": "ff6cb7dde5c63c10c2342105188c92205dfe66bb87e5af32a08fec2d14b98409",
+    "productIds": [
+      "cm-dvt-series"
+    ]
+  },
+  {
+    "pdfPage": 9,
+    "cataloguePages": [
+      17,
+      18
+    ],
+    "ordinal": 1,
+    "xref": 472375,
+    "smask": 484520,
+    "pixelWidth": 1024,
+    "pixelHeight": 1020,
+    "bbox": [
+      704.19,
+      50.28,
+      1324.32,
+      667.98
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 1024,
+    "normalizedPixelHeight": 1020,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-09_img-01_xref-472375.webp",
+    "normalizedSha256": "dcebd54f4aa43e8a263b8e30fc506dea802f82f14a2f0f63eec68d5ffedacd43",
+    "productIds": [
+      "cm-m-series"
+    ]
+  },
+  {
+    "pdfPage": 9,
+    "cataloguePages": [
+      17,
+      18
+    ],
+    "ordinal": 2,
+    "xref": 472376,
+    "smask": 484521,
+    "pixelWidth": 1181,
+    "pixelHeight": 1181,
+    "bbox": [
+      668.0,
+      143.18,
+      951.44,
+      426.62
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 1181,
+    "normalizedPixelHeight": 1181,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-09_img-02_xref-472376.webp",
+    "normalizedSha256": "5d34a164230175fe043c6178a7f7f8ed3647894ee96f379bab9fa1ef601e3255",
+    "productIds": [
+      "cm-m-series"
+    ]
+  },
+  {
+    "pdfPage": 9,
+    "cataloguePages": [
+      17,
+      18
+    ],
+    "ordinal": 3,
+    "xref": 472377,
+    "smask": 0,
+    "pixelWidth": 700,
+    "pixelHeight": 475,
+    "bbox": [
+      250.43,
+      193.51,
+      565.27,
+      407.05
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 700,
+    "normalizedPixelHeight": 475,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-09_img-03_xref-472377.webp",
+    "normalizedSha256": "f102482ce6c672d3593c53be6faafef7c2d1d1133a50f79512331a6293fae828",
+    "productIds": [
+      "inflatable-pressure-relief-seat-cushion"
+    ]
+  },
+  {
+    "pdfPage": 9,
+    "cataloguePages": [
+      17,
+      18
+    ],
+    "ordinal": 4,
+    "xref": 472378,
+    "smask": 0,
+    "pixelWidth": 567,
+    "pixelHeight": 567,
+    "bbox": [
+      80.2,
+      336.78,
+      288.51,
+      545.07
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 567,
+    "normalizedPixelHeight": 567,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-09_img-04_xref-472378.webp",
+    "normalizedSha256": "783300ccde84568264511149eb4ccd15a64eb1105954d4462074a3171d046c44",
+    "productIds": [
+      "inflatable-pressure-relief-seat-cushion"
+    ]
+  },
+  {
+    "pdfPage": 10,
+    "cataloguePages": [
+      19,
+      20
+    ],
+    "ordinal": 1,
+    "xref": 472382,
+    "smask": 484517,
+    "pixelWidth": 1024,
+    "pixelHeight": 1536,
+    "bbox": [
+      97.83,
+      40.77,
+      600.83,
+      795.27
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 1024,
+    "normalizedPixelHeight": 1536,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-10_img-01_xref-472382.webp",
+    "normalizedSha256": "930cef2a6d1827628618a10b5f8704318e48aae6c5c05198297b9e976e8e2c2b",
+    "productIds": [
+      "cm-as-series"
+    ]
+  },
+  {
+    "pdfPage": 10,
+    "cataloguePages": [
+      19,
+      20
+    ],
+    "ordinal": 2,
+    "xref": 472383,
+    "smask": 484518,
+    "pixelWidth": 413,
+    "pixelHeight": 413,
+    "bbox": [
+      744.16,
+      206.91,
+      1061.94,
+      524.69
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 413,
+    "normalizedPixelHeight": 413,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-10_img-02_xref-472383.webp",
+    "normalizedSha256": "6e5f3ed61103dad8998f9ceb10cacb58697dcbf62d3611dfcccc612a087fbb1d",
+    "productIds": [
+      "cm-gb-series"
+    ]
+  },
+  {
+    "pdfPage": 10,
+    "cataloguePages": [
+      19,
+      20
+    ],
+    "ordinal": 3,
+    "xref": 472384,
+    "smask": 484519,
+    "pixelWidth": 425,
+    "pixelHeight": 425,
+    "bbox": [
+      358.27,
+      286.65,
+      564.91,
+      513.38
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 425,
+    "normalizedPixelHeight": 425,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-10_img-03_xref-472384.webp",
+    "normalizedSha256": "798f0f50a0f6500739e4da108622944437fe66e8cf2d556353e1665e1f9b2b82",
+    "productIds": [
+      "cm-as-series"
+    ]
+  },
+  {
+    "pdfPage": 11,
+    "cataloguePages": [
+      21,
+      22
+    ],
+    "ordinal": 1,
+    "xref": 472388,
+    "smask": 472397,
+    "pixelWidth": 1792,
+    "pixelHeight": 1344,
+    "bbox": [
+      778.2,
+      349.97,
+      969.59,
+      510.75
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 1792,
+    "normalizedPixelHeight": 1344,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-11_img-01_xref-472388.webp",
+    "normalizedSha256": "2ba6ef73ddd041383b0bb77319b00cef7147b69f7eaea7552a7cecb1bb8d0b9a",
+    "productIds": [
+      "cm-hp1511"
+    ]
+  },
+  {
+    "pdfPage": 11,
+    "cataloguePages": [
+      21,
+      22
+    ],
+    "ordinal": 2,
+    "xref": 472389,
+    "smask": 472398,
+    "pixelWidth": 1024,
+    "pixelHeight": 1535,
+    "bbox": [
+      102.5,
+      519.64,
+      470.7,
+      958.46
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 1024,
+    "normalizedPixelHeight": 1535,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-11_img-02_xref-472389.webp",
+    "normalizedSha256": "4359a71fd335481ed19189cb020e51bf95c6b0959fc2024bfaacd53c051d799e",
+    "productIds": [
+      "cm-hp1511"
+    ]
+  },
+  {
+    "pdfPage": 11,
+    "cataloguePages": [
+      21,
+      22
+    ],
+    "ordinal": 3,
+    "xref": 472390,
+    "smask": 472399,
+    "pixelWidth": 1218,
+    "pixelHeight": 1005,
+    "bbox": [
+      981.15,
+      338.98,
+      1078.27,
+      416.46
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 1218,
+    "normalizedPixelHeight": 1005,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-11_img-03_xref-472390.webp",
+    "normalizedSha256": "05a1d40806cbaf99c67a82eebe18e949f8c2c0efae0787b2ce2e79faa7019b65",
+    "productIds": [
+      "cm-hp1511"
+    ]
+  },
+  {
+    "pdfPage": 11,
+    "cataloguePages": [
+      21,
+      22
+    ],
+    "ordinal": 4,
+    "xref": 472391,
+    "smask": 472400,
+    "pixelWidth": 1248,
+    "pixelHeight": 1206,
+    "bbox": [
+      970.57,
+      393.44,
+      1088.85,
+      500.37
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 1248,
+    "normalizedPixelHeight": 1206,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-11_img-04_xref-472391.webp",
+    "normalizedSha256": "efa449a2cda94faa2a700c68ed1db7f6995022a2da83ed1ce8a1edcb440e0bf1",
+    "productIds": [
+      "cm-hp1511"
+    ]
+  },
+  {
+    "pdfPage": 11,
+    "cataloguePages": [
+      21,
+      22
+    ],
+    "ordinal": 5,
+    "xref": 472392,
+    "smask": 472401,
+    "pixelWidth": 888,
+    "pixelHeight": 747,
+    "bbox": [
+      749.9,
+      661.86,
+      887.8,
+      773.44
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 888,
+    "normalizedPixelHeight": 747,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-11_img-05_xref-472392.webp",
+    "normalizedSha256": "55daa67dae241e3a5cf8244e6376b0cd37e765713416cc4e99e57025621fdfd5",
+    "productIds": [
+      "cm-hp1511"
+    ]
+  },
+  {
+    "pdfPage": 11,
+    "cataloguePages": [
+      21,
+      22
+    ],
+    "ordinal": 6,
+    "xref": 472393,
+    "smask": 472402,
+    "pixelWidth": 747,
+    "pixelHeight": 663,
+    "bbox": [
+      919.85,
+      658.85,
+      1044.72,
+      765.78
+    ],
+    "classification": "candidate",
+    "classificationReason": "",
+    "normalizedPixelWidth": 747,
+    "normalizedPixelHeight": 663,
+    "normalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-11_img-06_xref-472393.webp",
+    "normalizedSha256": "c912106ad4dc82e9ca31417573da4baa6a897c46306d75504e7a79dd5cf2d914",
+    "productIds": [
+      "cm-hp1511"
+    ]
+  }
+]

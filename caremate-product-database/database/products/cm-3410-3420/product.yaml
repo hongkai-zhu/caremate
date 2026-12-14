@@ -1,0 +1,36 @@
+schemaVersion: 1
+id: cm-3410-3420
+slug: cm-3410-3420
+status: published
+reviewStatus: source-verified-shared-images
+category: blood-pressure-monitoring
+subcategory: palm-sphygmomanometers
+name:
+  en: Palm-Type Aneroid Sphygmomanometer
+variants:
+- sku: CM-3410
+  label:
+    en: 1 tube
+- sku: CM-3420
+  label:
+    en: 2 tubes
+description:
+  en: ''
+features:
+  en:
+  - 'Pressure Gauge: Ø50 mm dial, clear scale, range 0–300 mmHg.'
+  - 'Housing: Chrome-plated housing, sturdy and nice appearance.'
+  - 'Two inflation options: single tube / double tube.'
+  - 'Compact integrated unit: gauge, inflation bulb, air release valve & end valve, easy operation.'
+  - 'Adult cuff: durable polyester with adjustable hook-and-loop fastener, comfortable fit.'
+  - 'Inflation system: PVC / latex optional, with end valve for pressure control.'
+  - 'Storage: Faux leather zipper case for storage & carry.'
+  - 'Application: For routine clinical and professional medical use.'
+images:
+- role: hero
+  file: images/hero.webp
+  alt:
+    en: Palm-Type Aneroid Sphygmomanometer
+  sourceType: catalogue-extracted
+editorialNotes: []
+sortOrder: 40

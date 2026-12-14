@@ -1,0 +1,31 @@
+schemaVersion: 1
+id: cm-3214-5
+slug: cm-3214-5
+status: published
+reviewStatus: source-verified
+category: blood-pressure-monitoring
+subcategory: emt-kits
+name:
+  en: EMT Emergency Blood Pressure Kit (System 5)
+variants:
+- sku: CM-3214-5
+description:
+  en: ''
+features:
+  en:
+  - 'Sphygmomanometer: Chrome-plated palm aneroid type, compact and easy to operate.'
+  - 'Cuff Configuration: 5 sizes (Infant, Child, Adult, Large Adult, Thigh) for various patients.'
+  - 'Inflation Bladders: 5 sizes of PVC bladders matching the cuffs.'
+  - 'Connecting Fittings: Male & female Luer connectors for easy cuff/bladder replacement.'
+  - 'Carrying Case: Heavy-duty polyester, flap opening, quick access, for emergency scenarios.'
+  - 'Application: Non-invasive blood pressure measurement, portable for emergency and clinical use.'
+images:
+- role: hero
+  file: images/hero.webp
+  alt:
+    en: EMT Emergency Blood Pressure Kit (System 5) (CM-3214-5)
+  sourceType: catalogue-extracted
+  modelSkus:
+  - CM-3214-5
+editorialNotes: []
+sortOrder: 100

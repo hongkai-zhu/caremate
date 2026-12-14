@@ -1,0 +1,40 @@
+{
+  "document": "Catalogue of Caremate20201201.pdf",
+  "pdfPages": [
+    6
+  ],
+  "cataloguePages": [
+    11
+  ],
+  "textExtraction": "Original PDF text layer, verified against the page layout.",
+  "notes": [],
+  "productId": "single-patient-blood-pressure-cuff-6175",
+  "imageSources": [
+    {
+      "pdfPage": 6,
+      "ordinal": 8,
+      "xref": 472356,
+      "sourcePixelDimensions": [
+        1760,
+        1344
+      ],
+      "sourceNormalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-06_img-08_xref-472356.webp",
+      "productFile": "images/hero.webp",
+      "cropBoxPixels": [
+        87,
+        99,
+        1732,
+        1296
+      ],
+      "paddingPixels": 41,
+      "outputPixelDimensions": [
+        1727,
+        1279
+      ],
+      "modelSkus": [
+        "6175"
+      ]
+    }
+  ],
+  "sourceTextPolicy": "Shared content is stored once per family. Model-specific catalogue details are kept on their corresponding variants."
+}

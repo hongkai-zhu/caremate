@@ -1,0 +1,125 @@
+schemaVersion: 1
+id: cm-hp1511
+slug: cm-hp1511
+status: published
+reviewStatus: source-verified
+category: patient-care
+subcategory: pressure-relief
+name:
+  en: Heel Protector
+variants:
+- sku: CM-HP1511
+  label:
+    en: Basic
+  specifications:
+    en:
+    - 'Complete Heel Offloading: Completely elevates the heel off the bed surface, preventing direct contact
+      and pressure on the heel area.'
+    - 'Adjustable and Secure Fixation: Equipped with two adjustable hook-and-loop fastening straps, allowing
+      tightness to be adjusted according to patient requirements for convenient application and removal.'
+    - 'Compatibility with DVT Compression Leg Sleeves: Features openings on both sides for use with DVT
+      intermittent sequential compression leg sleeves.'
+    - 'Soft Cushioning Structure: Helps reduce friction and shear forces, improving patient comfort during
+      use.'
+    - 'Breathable Lining: Uses a moisture-wicking lining to help keep the skin dry and comfortable.'
+    - 'Lightweight and Washable: Made of lightweight, washable fabric for easy cleaning and repeated use
+      in hospitals, elderly care facilities, and home care settings.'
+    - 'User Instructions Included: Supplied with an instruction manual to guide proper application and
+      use.'
+- sku: CM-HP1521
+  label:
+    en: Split-Type
+  specifications:
+    en:
+    - 'Split-Type Cushioning Structure: Independent split pads for flexible heel suspension adjustment
+      and personalized pressure relief.'
+    - 'Wide Adjustable Anti-Slip Straps: Multi-strap design for customizable tightness, secure fit and
+      reduced slippage.'
+    - 'DVT Sleeve Compatibility: Special cut-outs for use with DVT pneumatic compression leg sleeves,
+      combining heel protection and compression therapy.'
+    - 'Soft Skin-Friendly Lining: Low-friction velvet lining with moisture-wicking & odor-resistant properties;
+      latex-free for sensitive, fragile skin.'
+    - 'Ergonomic Ankle Stabilizer: Contoured support to restrict unwanted limb rotation and maintain stable
+      positioning.'
+    - 'Fully Openable Design: Enables wound inspection and dressing changes without taking off the whole
+      protector.'
+    - 'Lightweight Washable Fabric: Easy to clean and reusable for hospital, nursing and home care scenarios.'
+    - 'User Manual Included: For proper application guidance.'
+- sku: CM-HP1531
+  label:
+    en: Comfort
+  specifications:
+    en:
+    - 'Wide Adjustable Anti-Slip Straps: Secure fixation without excessive restraint, simple to put on
+      and take off.'
+    - 'DVT Sleeve Compatibility: Special cut-outs for DVT pneumatic compression sleeves, combining heel
+      protection and compression therapy.'
+    - 'Soft Skin-Friendly Lining: Low-friction velvet lining, moisture-wicking & odor-resistant; latex-free
+      for sensitive, fragile skin.'
+    - 'Ergonomic Ankle Stabilizer: Contoured support to limit unwanted limb rotation and keep stable positioning.'
+    - 'Lightweight Washable Fabric: Reusable and Easy to Clean for hospital, nursing and home care.'
+    - 'User Manual Included: For proper application guidance'
+description:
+  en: ''
+features:
+  en:
+  - 'Pressure Redistribution: Uses Polyfoam cushioning material to help evenly redistribute heel pressure
+    and reduce the risk of pressure injuries.'
+  - 'Adjustable Fastening: Equipped with secure and easily adjustable hook-and-loop fasteners for convenient
+    application and removal.'
+  - 'DVT-Compatible Design: Features openings on both sides for compatibility with DVT pneumatic compression
+    leg sleeves.'
+  - 'Soft and Breathable Lining: Features a soft, skin-friendly brushed lining to help absorb moisture
+    and wick away perspiration.'
+  - 'Latex-Free Material: Suitable for patients with latex sensitivity.'
+  - 'Rapid Recovery: Fully recovers its expanded shape within 1 minute after unpacking.'
+  - 'Applications: Suitable for hospitals, elderly care facilities, and home care settings.'
+images:
+- role: hero
+  file: images/hero.webp
+  alt:
+    en: Heel Protector — Basic (CM-HP1511)
+  sourceType: catalogue-extracted
+  modelSkus:
+  - CM-HP1511
+- role: gallery
+  file: images/gallery-02.webp
+  alt:
+    en: Heel Protector — Split-type (CM-HP1521)
+  sourceType: catalogue-extracted
+  modelSkus:
+  - CM-HP1521
+- role: gallery
+  file: images/gallery-03.webp
+  alt:
+    en: Heel Protector — Split-type, open (CM-HP1521)
+  sourceType: catalogue-extracted
+  modelSkus:
+  - CM-HP1521
+- role: gallery
+  file: images/gallery-04.webp
+  alt:
+    en: Heel Protector — Split-type, fitted (CM-HP1521)
+  sourceType: catalogue-extracted
+  modelSkus:
+  - CM-HP1521
+- role: gallery
+  file: images/gallery-05.webp
+  alt:
+    en: Heel Protector — Comfort (CM-HP1531)
+  sourceType: catalogue-extracted
+  modelSkus:
+  - CM-HP1531
+- role: gallery
+  file: images/gallery-06.webp
+  alt:
+    en: Heel Protector — Comfort, fitted (CM-HP1531)
+  sourceType: catalogue-extracted
+  modelSkus:
+  - CM-HP1531
+editorialNotes:
+- 'Printed page 21 contains an unrelated blood pressure cuff paragraph under Heel Protector. Excluded
+  from the product page: Product Application: Used in conjunction with electronic blood pressure monitors
+  or blood pressure measurement devices. Applies pressure to the patient''s upper arm or thigh through
+  cuff inflation for clinical non-invasive blood pressure measurement and monitoring.'
+sortOrder: 480

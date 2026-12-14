@@ -1,10 +1,11 @@
 import Link from "next/link"
+import { catalogueUrl } from "@/lib/catalogue"
 import { MapPin, Mail, Phone, HelpCircle, Download, Facebook, Linkedin, Instagram } from "lucide-react"
 
 const quickLinks = [
   { name: "Contact Us", href: "/contact", icon: MapPin },
   { name: "FAQs", href: "/contact", icon: HelpCircle },
-  { name: "Download Catalogue", href: "/files/maincatalogue.pdf", icon: Download, external: true },
+  { name: "Download Catalogue", href: catalogueUrl, icon: Download, external: true },
 ]
 
 const footerLinks = [
@@ -24,6 +25,7 @@ export function Footer() {
               <Link
                 key={link.name}
                 href={link.href}
+                prefetch={link.external ? false : undefined}
                 target={link.external ? "_blank" : undefined}
                 rel={link.external ? "noopener noreferrer" : undefined}
                 className="flex flex-col items-center gap-3 p-4 text-center hover:text-primary transition-colors group"

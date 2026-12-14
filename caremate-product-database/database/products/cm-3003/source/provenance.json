@@ -1,0 +1,104 @@
+{
+  "document": "Catalogue of Caremate20201201.pdf",
+  "pdfPages": [
+    1
+  ],
+  "cataloguePages": [
+    2
+  ],
+  "textExtraction": "Original PDF text layer, verified against the page layout.",
+  "notes": [],
+  "productId": "cm-3003",
+  "imageSources": [
+    {
+      "pdfPage": 1,
+      "ordinal": 6,
+      "xref": 484536,
+      "sourcePixelDimensions": [
+        1192,
+        1132
+      ],
+      "sourceNormalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-01_img-06_xref-484536.webp",
+      "productFile": "images/hero.webp",
+      "cropBoxPixels": [
+        39,
+        45,
+        1157,
+        1103
+      ],
+      "paddingPixels": 28,
+      "outputPixelDimensions": [
+        1174,
+        1114
+      ],
+      "modelSkus": [
+        "CM-3003"
+      ]
+    },
+    {
+      "pdfPage": 1,
+      "ordinal": 7,
+      "xref": 484537,
+      "sourcePixelDimensions": [
+        156,
+        450
+      ],
+      "sourceNormalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-01_img-07_xref-484537.webp",
+      "productFile": "images/gallery-02.webp",
+      "sourceClipPoints": [
+        1000,
+        722,
+        1057,
+        792
+      ],
+      "renderScale": 8,
+      "cropBoxPixels": [
+        37,
+        19,
+        450,
+        536
+      ],
+      "paddingPixels": 13,
+      "outputPixelDimensions": [
+        439,
+        543
+      ],
+      "modelSkus": [
+        "CM-3003"
+      ]
+    },
+    {
+      "pdfPage": 1,
+      "ordinal": 8,
+      "xref": 484538,
+      "sourcePixelDimensions": [
+        273,
+        114
+      ],
+      "sourceNormalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-01_img-08_xref-484538.webp",
+      "productFile": "images/gallery-02.webp",
+      "sourceClipPoints": [
+        1000,
+        722,
+        1057,
+        792
+      ],
+      "renderScale": 8,
+      "cropBoxPixels": [
+        37,
+        19,
+        450,
+        536
+      ],
+      "paddingPixels": 13,
+      "outputPixelDimensions": [
+        439,
+        543
+      ],
+      "modelSkus": [
+        "CM-3003"
+      ]
+    }
+  ],
+  "sourceTextPolicy": "Shared content is stored once per family. Model-specific catalogue details are kept on their corresponding variants."
+}

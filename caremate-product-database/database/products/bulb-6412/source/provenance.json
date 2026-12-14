@@ -1,0 +1,40 @@
+{
+  "document": "Catalogue of Caremate20201201.pdf",
+  "pdfPages": [
+    5
+  ],
+  "cataloguePages": [
+    9
+  ],
+  "textExtraction": "Original PDF text layer, verified against the page layout.",
+  "notes": [],
+  "productId": "bulb-6412",
+  "imageSources": [
+    {
+      "pdfPage": 5,
+      "ordinal": 8,
+      "xref": 484581,
+      "sourcePixelDimensions": [
+        113,
+        202
+      ],
+      "sourceNormalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-05_img-08_xref-484581.webp",
+      "productFile": "images/hero.webp",
+      "cropBoxPixels": [
+        11,
+        16,
+        113,
+        202
+      ],
+      "paddingPixels": 5,
+      "outputPixelDimensions": [
+        112,
+        196
+      ],
+      "modelSkus": [
+        "6412"
+      ]
+    }
+  ],
+  "sourceTextPolicy": "Shared content is stored once per family. Model-specific catalogue details are kept on their corresponding variants."
+}

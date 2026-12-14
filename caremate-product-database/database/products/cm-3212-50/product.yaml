@@ -1,0 +1,35 @@
+schemaVersion: 1
+id: cm-3212-50
+slug: cm-3212-50
+status: published
+reviewStatus: source-verified
+category: blood-pressure-monitoring
+subcategory: emt-kits
+name:
+  en: EMT Emergency Medical Kit
+variants:
+- sku: CM-3212-50
+description:
+  en: ''
+features:
+  en:
+  - 'Sphygmomanometer: Chrome-plated palm aneroid type, compact and easy to operate.'
+  - 'Cuff Configuration: 5 sizes (Infant, Child, Adult, Large Adult, Thigh) for different patients.'
+  - 'Inflation Bladders: 5 sizes of PVC bladders matching the cuffs.'
+  - 'Stethoscope: Nurse stethoscope for clinical auscultation.'
+  - 'Examination Tools: Reflex hammer, medical scissors, disposable exam flashlight.'
+  - 'Auxiliary Accessories: Measuring tape and ID badge.'
+  - 'Connecting Fittings: Male & female Luer connectors for easy replacement of cuffs and bladders.'
+  - 'Storage Design: Portable case with divided compartments for organized storage.'
+  - 'Application: All-in-one kit for emergency and clinical use; for blood pressure measurement, auscultation
+    and basic physical exam.'
+images:
+- role: hero
+  file: images/hero.webp
+  alt:
+    en: EMT Emergency Medical Kit (CM-3212-50)
+  sourceType: catalogue-extracted
+  modelSkus:
+  - CM-3212-50
+editorialNotes: []
+sortOrder: 110

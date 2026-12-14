@@ -77,7 +77,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
           </p>
           <p className="mt-6 text-sm text-primary-foreground/70">
             {productCount} {productCount === 1 ? "product family" : "product families"}
-            {skuCount > 0 && ` · ${skuCount} models`}
+            {skuCount > 0 && ` · ${skuCount} ${skuCount === 1 ? "model" : "models"}`}
           </p>
         </div>
       </section>
@@ -140,7 +140,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
                   <div className="flex flex-1 flex-col p-5">
                     <p className="text-xs text-muted-foreground">
                       {subcategory.productCount} {subcategory.productCount === 1 ? "product" : "products"}
-                      {subcategory.skuCount > 0 && ` · ${subcategory.skuCount} models`}
+                      {subcategory.skuCount > 0 && ` · ${subcategory.skuCount} ${subcategory.skuCount === 1 ? "model" : "models"}`}
                     </p>
                     <h2 className="mt-2 text-xl font-medium text-foreground group-hover:text-primary">
                       {subcategory.name}

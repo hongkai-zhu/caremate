@@ -1,0 +1,40 @@
+schemaVersion: 1
+id: gauge-6011
+slug: gauge-6011
+status: published
+reviewStatus: source-verified
+category: blood-pressure-accessories
+subcategory: gauges
+name:
+  en: Standard Aneroid Sphygmomanometer Gauge
+variants:
+- sku: '6011'
+description:
+  en: ''
+features:
+  en:
+  - 'Dial Design: Features a circular dial with a measurement range of 0–300 mmHg and a clear scale for
+    easy reading of blood pressure measurement values.'
+  - 'Scale Graduation: 2 mmHg, facilitating accurate reading of pressure changes.'
+  - 'Measurement Accuracy: ±3 mmHg.'
+  - 'Weight: Available in two specifications: 95 g and 120 g.'
+  - 'Color Options: Available in a variety of colors to meet different product appearance and color matching
+    requirements.'
+  - 'Application: Suitable for assembly and replacement during the repair and maintenance of aneroid sphygmomanometers.'
+images:
+- role: hero
+  file: images/hero.webp
+  alt:
+    en: Standard Aneroid Sphygmomanometer Gauge (6011)
+  sourceType: catalogue-extracted
+  modelSkus:
+  - '6011'
+- role: gallery
+  file: images/gallery-02.webp
+  alt:
+    en: Standard Aneroid Sphygmomanometer Gauge — Available colors (6011)
+  sourceType: catalogue-extracted
+  modelSkus:
+  - '6011'
+editorialNotes: []
+sortOrder: 240

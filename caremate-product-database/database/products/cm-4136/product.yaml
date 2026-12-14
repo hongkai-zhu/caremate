@@ -1,0 +1,42 @@
+schemaVersion: 1
+id: cm-4136
+slug: cm-4136
+status: published
+reviewStatus: source-verified
+category: stethoscopes
+subcategory: professional-stethoscopes
+name:
+  en: Stainless Steel Double-Head Stethoscope
+variants:
+- sku: CM-4136
+  label:
+    en: Adult
+description:
+  en: ''
+features:
+  en:
+  - 'Chestpiece: Constructed from premium stainless steel, fitted with a non-chill rim and high-performance
+    diaphragm for improved comfort and clear auscultation.'
+  - 'Sound Tubing: Thick-walled Y-shaped acoustic tubing ensures reliable sound transmission.'
+  - 'Binaural Tubes: Anatomically designed for a secure, comfortable fit.'
+  - 'Spare Accessories: Includes one pair of hard ear tips, one pair of soft screw-on ear tips and one
+    spare diaphragm.'
+  - 'Packaging: Elegant premium gift box, ideal for display and storage.'
+  - 'Applications: For routine clinical auscultation by medical professionals.'
+images:
+- role: hero
+  file: images/hero.webp
+  alt:
+    en: Stainless Steel Double-Head Stethoscope (CM-4136)
+  sourceType: catalogue-extracted
+  modelSkus:
+  - CM-4136
+- role: packaging
+  file: images/gallery-02.webp
+  alt:
+    en: Stainless Steel Double-Head Stethoscope — Boxed set (CM-4136)
+  sourceType: catalogue-extracted
+  modelSkus:
+  - CM-4136
+editorialNotes: []
+sortOrder: 210

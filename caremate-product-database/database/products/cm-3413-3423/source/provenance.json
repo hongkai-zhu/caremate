@@ -1,0 +1,39 @@
+{
+  "document": "Catalogue of Caremate20201201.pdf",
+  "pdfPages": [
+    1
+  ],
+  "cataloguePages": [
+    1
+  ],
+  "textExtraction": "Original PDF text layer, verified against the page layout.",
+  "notes": [
+    "Separated “sturdyand” in the housing description."
+  ],
+  "productId": "cm-3413-3423",
+  "imageSources": [
+    {
+      "pdfPage": 1,
+      "ordinal": 5,
+      "xref": 484535,
+      "sourcePixelDimensions": [
+        443,
+        453
+      ],
+      "sourceNormalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-01_img-05_xref-484535.webp",
+      "productFile": "images/hero.webp",
+      "cropBoxPixels": [
+        9,
+        9,
+        410,
+        441
+      ],
+      "paddingPixels": 11,
+      "outputPixelDimensions": [
+        423,
+        454
+      ]
+    }
+  ],
+  "sourceTextPolicy": "Shared content is stored once per family. Model-specific catalogue details are kept on their corresponding variants."
+}

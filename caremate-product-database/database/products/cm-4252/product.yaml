@@ -1,0 +1,32 @@
+schemaVersion: 1
+id: cm-4252
+slug: cm-4252
+status: published
+reviewStatus: source-verified
+category: stethoscopes
+subcategory: professional-stethoscopes
+name:
+  en: Master-Lite Lightweight Stethoscope
+variants:
+- sku: CM-4252
+description:
+  en: ''
+features:
+  en:
+  - 'Chestpiece: Zinc alloy with silver chrome-plated finish, lightweight and durable.'
+  - 'Auscultation Structure: Special rear-pressure design on chestpiece for enhanced auscultation performance.'
+  - 'Binaural Tubes: Spring-loaded and anatomically shaped for stable structure and comfortable fit.'
+  - 'Sound Tubing: Flexible PVC Y-type acoustic tubing for daily use.'
+  - 'Product Design: Lightweight build for easy operation and comfortable wearing.'
+  - 'Packaging: Elegant premium gift box, ideal for display and storage.'
+  - 'Applications: For routine clinical auscultation and vital sign checks in hospitals and clinics.'
+images:
+- role: hero
+  file: images/hero.webp
+  alt:
+    en: Master-Lite Lightweight Stethoscope (CM-4252)
+  sourceType: catalogue-extracted
+  modelSkus:
+  - CM-4252
+editorialNotes: []
+sortOrder: 230

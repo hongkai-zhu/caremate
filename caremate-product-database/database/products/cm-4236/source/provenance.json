@@ -1,0 +1,65 @@
+{
+  "document": "Catalogue of Caremate20201201.pdf",
+  "pdfPages": [
+    4
+  ],
+  "cataloguePages": [
+    8
+  ],
+  "textExtraction": "Original PDF text layer, verified against the page layout.",
+  "notes": [],
+  "productId": "cm-4236",
+  "imageSources": [
+    {
+      "pdfPage": 4,
+      "ordinal": 7,
+      "xref": 484567,
+      "sourcePixelDimensions": [
+        578,
+        491
+      ],
+      "sourceNormalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-04_img-07_xref-484567.webp",
+      "productFile": "images/hero.webp",
+      "cropBoxPixels": [
+        6,
+        7,
+        574,
+        491
+      ],
+      "paddingPixels": 14,
+      "outputPixelDimensions": [
+        596,
+        512
+      ],
+      "modelSkus": [
+        "CM-4236"
+      ]
+    },
+    {
+      "pdfPage": 4,
+      "ordinal": 8,
+      "xref": 484568,
+      "sourcePixelDimensions": [
+        284,
+        148
+      ],
+      "sourceNormalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-04_img-08_xref-484568.webp",
+      "productFile": "images/gallery-02.webp",
+      "cropBoxPixels": [
+        6,
+        5,
+        282,
+        146
+      ],
+      "paddingPixels": 7,
+      "outputPixelDimensions": [
+        290,
+        155
+      ],
+      "modelSkus": [
+        "CM-4236"
+      ]
+    }
+  ],
+  "sourceTextPolicy": "Shared content is stored once per family. Model-specific catalogue details are kept on their corresponding variants."
+}

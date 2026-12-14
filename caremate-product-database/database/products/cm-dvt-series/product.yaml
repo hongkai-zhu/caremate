@@ -1,0 +1,41 @@
+schemaVersion: 1
+id: cm-dvt-series
+slug: cm-dvt-series
+status: published
+reviewStatus: source-verified-shared-images
+category: compression-therapy
+subcategory: dvt-compression-sleeves
+name:
+  en: Deep Vein Thrombosis (DVT) Prevention Compression Leg Garments
+variants:
+- sku: CM-DVTMD
+- sku: CM-DVTM2
+- sku: CM-DVTMSQ
+description:
+  en: DVT Sleeve
+features:
+  en:
+  - 'Product Design: Specifically designed to promote venous blood circulation and assist in the prevention
+    of deep vein thrombosis (DVT).'
+  - 'Compression System: Used in conjunction with a portable pneumatic compression system to achieve cyclic
+    pressure through intermittent pneumatic compression.'
+  - 'Pneumatic Compression Technology: Simulates the natural muscle pump action of the human leg to promote
+    venous blood return.'
+  - 'Circulation Improvement: Helps promote venous blood circulation in the lower extremities and assist
+    in the prevention of deep vein thrombosis (DVT).'
+  - 'Edema Management: Helps reduce lower limb swelling and associated discomfort.'
+  - 'Postoperative Care: Assists postoperative recovery and is suitable for postoperative lower limb care.'
+  - 'Applications: Suitable for clinical use in hospitals and home care settings.'
+images:
+- role: hero
+  file: images/hero.webp
+  alt:
+    en: Deep Vein Thrombosis (DVT) Prevention Compression Leg Garments — Single connector
+  sourceType: catalogue-extracted
+- role: gallery
+  file: images/gallery-02.webp
+  alt:
+    en: Deep Vein Thrombosis (DVT) Prevention Compression Leg Garments — Multiple connectors
+  sourceType: catalogue-extracted
+editorialNotes: []
+sortOrder: 430

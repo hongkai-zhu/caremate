@@ -1,0 +1,61 @@
+{
+  "document": "Catalogue of Caremate20201201.pdf",
+  "pdfPages": [
+    8
+  ],
+  "cataloguePages": [
+    16
+  ],
+  "textExtraction": "Original PDF text layer, verified against the page layout.",
+  "notes": [],
+  "productId": "cm-dvt-series",
+  "imageSources": [
+    {
+      "pdfPage": 8,
+      "ordinal": 3,
+      "xref": 472371,
+      "sourcePixelDimensions": [
+        1280,
+        1467
+      ],
+      "sourceNormalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-08_img-03_xref-472371.webp",
+      "productFile": "images/hero.webp",
+      "counterclockwiseDegrees": 9.42,
+      "cropBoxPixels": [
+        258,
+        176,
+        1190,
+        1451
+      ],
+      "paddingPixels": 32,
+      "outputPixelDimensions": [
+        996,
+        1339
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "ordinal": 2,
+      "xref": 472370,
+      "sourcePixelDimensions": [
+        6720,
+        7700
+      ],
+      "sourceNormalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-08_img-02_xref-472370.webp",
+      "productFile": "images/gallery-02.webp",
+      "counterclockwiseDegrees": -6.85,
+      "cropBoxPixels": [
+        561,
+        269,
+        2036,
+        2415
+      ],
+      "paddingPixels": 54,
+      "outputPixelDimensions": [
+        1264,
+        1800
+      ]
+    }
+  ],
+  "sourceTextPolicy": "Shared content is stored once per family. Model-specific catalogue details are kept on their corresponding variants."
+}

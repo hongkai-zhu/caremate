@@ -3,6 +3,7 @@ import { Analytics } from '@vercel/analytics/next'
 import './globals.css'
 import { Header } from '@/components/layout/header'
 import { Footer } from '@/components/layout/footer'
+import { getProductSearchEntries, productCategories } from '@/lib/products'
 
 export const metadata: Metadata = {
   title: 'Caremate Medical Device | Professional Medical Equipment',
@@ -18,7 +19,13 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className="font-sans antialiased">
-        <Header />
+        <Header
+          searchProducts={getProductSearchEntries()}
+          categories={productCategories.map(({ id, name }) => ({
+            name: name.en || id,
+            href: `/products/${id}`,
+          }))}
+        />
         <main>{children}</main>
         <Footer />
         <Analytics />

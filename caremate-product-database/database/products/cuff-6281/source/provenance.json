@@ -1,0 +1,40 @@
+{
+  "document": "Catalogue of Caremate20201201.pdf",
+  "pdfPages": [
+    6
+  ],
+  "cataloguePages": [
+    12
+  ],
+  "textExtraction": "Original PDF text layer, verified against the page layout.",
+  "notes": [],
+  "productId": "cuff-6281",
+  "imageSources": [
+    {
+      "pdfPage": 6,
+      "ordinal": 4,
+      "xref": 472352,
+      "sourcePixelDimensions": [
+        379,
+        121
+      ],
+      "sourceNormalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-06_img-04_xref-472352.webp",
+      "productFile": "images/hero.webp",
+      "cropBoxPixels": [
+        0,
+        0,
+        379,
+        121
+      ],
+      "paddingPixels": 9,
+      "outputPixelDimensions": [
+        397,
+        139
+      ],
+      "modelSkus": [
+        "6281"
+      ]
+    }
+  ],
+  "sourceTextPolicy": "Shared content is stored once per family. Model-specific catalogue details are kept on their corresponding variants."
+}

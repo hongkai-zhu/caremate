@@ -1,0 +1,58 @@
+schemaVersion: 1
+id: cm-pi-pressure-infusor-series
+slug: cm-pi-pressure-infusor-series
+status: published
+reviewStatus: source-verified
+category: patient-care
+subcategory: pressure-infusors
+name:
+  en: Pressure Infuser Bag
+variants:
+- sku: CM-PI500
+  label:
+    en: 500 ml
+- sku: CM-PI1000
+  label:
+    en: 1000 ml
+- sku: CM-PI3000
+  label:
+    en: 3000 ml
+description:
+  en: ''
+features:
+  en:
+  - 'Pressurization: Manual inflation bulb, max pressure 300 mmHg, meets clinical pressurized infusion
+    requirements.'
+  - 'Pressure Monitoring: Built-in pressure gauge for real-time pressure observation.'
+  - 'Safety Control: Three-way stopcock for pressure adjustment and safe pressure release.'
+  - 'Material: Durable TPU/nylon composite outer cover.'
+  - 'Viewing Window: Transparent window to observe infusion bag and fluid.'
+  - 'Capacity: Compatible with 500 ml, 1000 ml, 3000 ml infusion bags.'
+  - 'Fixation: Hook-and-loop closure for easy loading and secure fixing.'
+  - 'Suspension: Top hanging loop for suspension.'
+  - 'Application: Clinical IV pressurized infusion to speed up fluid delivery; suitable for ED, OR and
+    ICU, also for arterial line flushing.'
+images:
+- role: hero
+  file: images/hero.webp
+  alt:
+    en: Pressure Infuser Bag (CM-PI500)
+  sourceType: catalogue-extracted
+  modelSkus:
+  - CM-PI500
+- role: gallery
+  file: images/gallery-02.webp
+  alt:
+    en: Pressure Infuser Bag (CM-PI1000)
+  sourceType: catalogue-extracted
+  modelSkus:
+  - CM-PI1000
+- role: gallery
+  file: images/gallery-03.webp
+  alt:
+    en: Pressure Infuser Bag (CM-PI3000)
+  sourceType: catalogue-extracted
+  modelSkus:
+  - CM-PI3000
+editorialNotes: []
+sortOrder: 400

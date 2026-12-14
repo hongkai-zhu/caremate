@@ -1,0 +1,46 @@
+schemaVersion: 1
+id: cm-as-series
+slug: cm-as-series
+status: published
+reviewStatus: source-verified-shared-images
+category: patient-care
+subcategory: patient-transfer
+name:
+  en: Inflatable Patient Transfer Mattress / Air-Assisted Patient Transfer Mattress
+variants:
+- sku: CM-AS7232
+- sku: CM-AS7840
+description:
+  en: Air Sheet for Patient Transfer
+features:
+  en:
+  - 'Air Cushion Friction-Reduction Technology: The bottom features an air-permeable hole design. By releasing
+    airflow to form an air cushion, it reduces friction during the transfer process, making patient transfers
+    smoother and easier.'
+  - 'Enhanced Caregiver Safety: Reduces the need for caregivers to repeatedly pull and lift patients during
+    handling, helping to decrease physical strain and improve transfer efficiency.'
+  - 'High Load Capacity: The standard model has a maximum load capacity of 500 lbs (227 kg), while the
+    extra-wide reinforced bariatric model has a maximum load capacity of 1,000 lbs (454 kg).'
+  - 'Reinforced Transfer Handles: Equipped with 8–12 high-strength peripheral handles to facilitate coordinated
+    patient transfers by multiple caregivers.'
+  - 'Compatibility with General Inflation Equipment: Compatible with standard medical air pumps or portable
+    blowers. (Air pump is not included with the product.)'
+  - 'Easy Cleaning and Maintenance: The surface can be cleaned by wiping and is compatible with hospital-grade
+    disinfectants, helping meet infection control requirements in medical environments.'
+  - 'Applications: Suitable for hospitals, operating rooms, and various patient care facilities.'
+images:
+- role: hero
+  file: images/hero.webp
+  alt:
+    en: Inflatable Patient Transfer Mattress / Air-Assisted Patient Transfer Mattress
+  sourceType: catalogue-extracted
+- role: detail
+  file: images/gallery-02.webp
+  alt:
+    en: Inflatable Patient Transfer Mattress / Air-Assisted Patient Transfer Mattress — Standard and bariatric
+      size and load capacity chart
+  sourceType: catalogue-extracted
+editorialNotes:
+- The size diagram identifies Standard and Bariatric capacities but does not explicitly assign SKUs to
+  the sizes.
+sortOrder: 460

@@ -1,0 +1,30 @@
+schemaVersion: 1
+id: bulb-6413
+slug: bulb-6413
+status: published
+reviewStatus: source-verified
+category: blood-pressure-accessories
+subcategory: inflation-bulbs
+name:
+  en: Standard PVC Inflation Bulb
+variants:
+- sku: '6413'
+description:
+  en: ''
+features:
+  en:
+  - 'Material: Made of PVC material with good flexibility and durability.'
+  - 'Connection Structure: Equipped with an end valve for convenient connection to the sphygmomanometer
+    inflation tubing.'
+  - 'Product Application: Suitable for the inflation system of aneroid sphygmomanometers, used to inflate
+    the blood pressure cuff.'
+images:
+- role: hero
+  file: images/hero.webp
+  alt:
+    en: Standard PVC Inflation Bulb (6413)
+  sourceType: catalogue-extracted
+  modelSkus:
+  - '6413'
+editorialNotes: []
+sortOrder: 280

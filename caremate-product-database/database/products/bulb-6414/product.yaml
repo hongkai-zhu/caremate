@@ -1,0 +1,30 @@
+schemaVersion: 1
+id: bulb-6414
+slug: bulb-6414
+status: published
+reviewStatus: source-verified
+category: blood-pressure-accessories
+subcategory: inflation-bulbs
+name:
+  en: Four-Ply PVC Inflation Bulb
+variants:
+- sku: '6414'
+description:
+  en: ''
+features:
+  en:
+  - 'Material: Adopts a four-ply PVC structure with good elasticity and flexibility.'
+  - 'Connection Structure: Equipped with a plastic end valve for convenient connection to the sphygmomanometer
+    inflation tubing.'
+  - 'Product Application: Suitable for the inflation system of aneroid sphygmomanometers, used to inflate
+    the blood pressure cuff.'
+images:
+- role: hero
+  file: images/hero.webp
+  alt:
+    en: Four-Ply PVC Inflation Bulb (6414)
+  sourceType: catalogue-extracted
+  modelSkus:
+  - '6414'
+editorialNotes: []
+sortOrder: 290

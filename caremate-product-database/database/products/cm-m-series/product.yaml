@@ -1,0 +1,40 @@
+schemaVersion: 1
+id: cm-m-series
+slug: cm-m-series
+status: published
+reviewStatus: source-verified-shared-images
+category: patient-care
+subcategory: pressure-relief
+name:
+  en: Medical Foam Mattress – For Patient Care
+variants:
+- sku: CM-M280
+- sku: CM-M080
+description:
+  en: ''
+features:
+  en:
+  - 'Pressure Relief: The foam structure helps evenly distribute body weight, reduce localized pressure,
+    and assist in the prevention of pressure injuries.'
+  - 'Safety and Reliability: The inner layer is made of flame-retardant materials, combined with medical-grade
+    materials, suitable for medical care settings.'
+  - 'Waterproof and Easy to Clean: The cover features liquid-resistant and stain-resistant properties
+    and can be cleaned by direct wiping, helping maintain a hygienic patient care environment.'
+  - 'Sturdy and Durable: Equipped with a reinforced zipper and reinforced stitching, improving product
+    durability and extending service life.'
+  - 'Space-Saving Packaging Design: Adopts compressed roll packaging to reduce storage space requirements
+    and transportation costs.'
+  - 'Applications: Suitable for various medical care settings.'
+images:
+- role: hero
+  file: images/hero.webp
+  alt:
+    en: Medical Foam Mattress – For Patient Care
+  sourceType: catalogue-extracted
+- role: detail
+  file: images/gallery-02.webp
+  alt:
+    en: Medical Foam Mattress – For Patient Care — Foam core cutaway
+  sourceType: catalogue-extracted
+editorialNotes: []
+sortOrder: 450

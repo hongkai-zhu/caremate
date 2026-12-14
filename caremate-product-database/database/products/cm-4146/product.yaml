@@ -1,0 +1,44 @@
+schemaVersion: 1
+id: cm-4146
+slug: cm-4146
+status: published
+reviewStatus: source-verified
+category: stethoscopes
+subcategory: professional-stethoscopes
+name:
+  en: Cardiology Stainless Steel Double-Head Stethoscope
+variants:
+- sku: CM-4146
+description:
+  en: ''
+features:
+  en:
+  - 'Chestpiece: Premium stainless steel dual-sided chestpiece with non-chill rims on both sides for patient
+    comfort and versatile auscultation.'
+  - 'Sound Tubing: Single dual-lumen PVC tube with internal spring, reducing friction noise for clear
+    sound transmission.'
+  - 'Binaural Tubes: Spring-binaural construction for excellent stability during prolonged professional
+    use.'
+  - 'Ear Tips: Standard screw-on ear tips for a secure fit.'
+  - 'Spare Accessories: One pair of hard ear tips, one pair of soft screw-on ear tips and one spare diaphragm
+    for easy replacement.'
+  - 'Packaging: Elegant premium gift box, ideal for display and storage.'
+  - 'Applications: For clinical auscultation in cardiology departments, hospitals and clinics.'
+images:
+- role: hero
+  file: images/hero.webp
+  alt:
+    en: Cardiology Stainless Steel Double-Head Stethoscope (CM-4146)
+  sourceType: catalogue-extracted
+  modelSkus:
+  - CM-4146
+- role: packaging
+  file: images/gallery-02.webp
+  alt:
+    en: Cardiology Stainless Steel Double-Head Stethoscope — Boxed set (CM-4146)
+  sourceType: catalogue-extracted
+  modelSkus:
+  - CM-4146
+editorialNotes:
+- Corrected spacing, capitalization and punctuation in the tubing, ear tips and spare accessories text.
+sortOrder: 190

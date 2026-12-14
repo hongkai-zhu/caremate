@@ -1,0 +1,168 @@
+{
+  "document": "Catalogue of Caremate20201201.pdf",
+  "pdfPages": [
+    11
+  ],
+  "cataloguePages": [
+    21,
+    22
+  ],
+  "textExtraction": "Original PDF text layer, verified against the page layout.",
+  "notes": [
+    "Printed page 21 contains an unrelated blood pressure cuff paragraph under Heel Protector. Excluded from the product page: Product Application: Used in conjunction with electronic blood pressure monitors or blood pressure measurement devices. Applies pressure to the patient's upper arm or thigh through cuff inflation for clinical non-invasive blood pressure measurement and monitoring."
+  ],
+  "productId": "cm-hp1511",
+  "imageSources": [
+    {
+      "pdfPage": 11,
+      "ordinal": 2,
+      "xref": 472389,
+      "sourcePixelDimensions": [
+        1024,
+        1535
+      ],
+      "sourceNormalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-11_img-02_xref-472389.webp",
+      "productFile": "images/hero.webp",
+      "cropBoxPixels": [
+        295,
+        165,
+        821,
+        928
+      ],
+      "paddingPixels": 19,
+      "outputPixelDimensions": [
+        564,
+        801
+      ],
+      "modelSkus": [
+        "CM-HP1511"
+      ]
+    },
+    {
+      "pdfPage": 11,
+      "ordinal": 3,
+      "xref": 472390,
+      "sourcePixelDimensions": [
+        1218,
+        1005
+      ],
+      "sourceNormalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-11_img-03_xref-472390.webp",
+      "productFile": "images/gallery-02.webp",
+      "cropBoxPixels": [
+        74,
+        75,
+        1122,
+        946
+      ],
+      "paddingPixels": 26,
+      "outputPixelDimensions": [
+        1100,
+        923
+      ],
+      "modelSkus": [
+        "CM-HP1521"
+      ]
+    },
+    {
+      "pdfPage": 11,
+      "ordinal": 1,
+      "xref": 472388,
+      "sourcePixelDimensions": [
+        1792,
+        1344
+      ],
+      "sourceNormalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-11_img-01_xref-472388.webp",
+      "productFile": "images/gallery-03.webp",
+      "cropBoxPixels": [
+        8,
+        119,
+        1766,
+        1096
+      ],
+      "paddingPixels": 44,
+      "outputPixelDimensions": [
+        1800,
+        1038
+      ],
+      "modelSkus": [
+        "CM-HP1521"
+      ]
+    },
+    {
+      "pdfPage": 11,
+      "ordinal": 4,
+      "xref": 472391,
+      "sourcePixelDimensions": [
+        1248,
+        1206
+      ],
+      "sourceNormalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-11_img-04_xref-472391.webp",
+      "productFile": "images/gallery-04.webp",
+      "cropBoxPixels": [
+        131,
+        329,
+        1248,
+        1031
+      ],
+      "paddingPixels": 28,
+      "outputPixelDimensions": [
+        1173,
+        758
+      ],
+      "modelSkus": [
+        "CM-HP1521"
+      ]
+    },
+    {
+      "pdfPage": 11,
+      "ordinal": 5,
+      "xref": 472392,
+      "sourcePixelDimensions": [
+        888,
+        747
+      ],
+      "sourceNormalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-11_img-05_xref-472392.webp",
+      "productFile": "images/gallery-05.webp",
+      "cropBoxPixels": [
+        41,
+        47,
+        861,
+        721
+      ],
+      "paddingPixels": 20,
+      "outputPixelDimensions": [
+        860,
+        714
+      ],
+      "modelSkus": [
+        "CM-HP1531"
+      ]
+    },
+    {
+      "pdfPage": 11,
+      "ordinal": 6,
+      "xref": 472393,
+      "sourcePixelDimensions": [
+        747,
+        663
+      ],
+      "sourceNormalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-11_img-06_xref-472393.webp",
+      "productFile": "images/gallery-06.webp",
+      "cropBoxPixels": [
+        29,
+        59,
+        747,
+        613
+      ],
+      "paddingPixels": 18,
+      "outputPixelDimensions": [
+        754,
+        590
+      ],
+      "modelSkus": [
+        "CM-HP1531"
+      ]
+    }
+  ],
+  "sourceTextPolicy": "Shared content is stored once per family. Model-specific catalogue details are kept on their corresponding variants."
+}

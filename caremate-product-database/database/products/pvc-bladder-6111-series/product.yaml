@@ -1,0 +1,57 @@
+schemaVersion: 1
+id: pvc-bladder-6111-series
+slug: pvc-bladder-6111-series
+status: published
+reviewStatus: source-verified-shared-images
+category: blood-pressure-accessories
+subcategory: bladders
+name:
+  en: PVC Single-Tube Inflation Bladder
+variants:
+- sku: '6111'
+  label:
+    en: Infant
+  specifications:
+    en:
+    - 'Dimension: 115 × 55 mm, tolerance: ±10 mm.'
+- sku: '6112'
+  label:
+    en: Child
+  specifications:
+    en:
+    - 'Dimension: 175 × 80 mm, tolerance: ±10 mm.'
+- sku: '6113'
+  label:
+    en: Adult
+  specifications:
+    en:
+    - 'Dimension: 215 × 120 mm, tolerance: ±10 mm.'
+- sku: '6114'
+  label:
+    en: Large Adult
+  specifications:
+    en:
+    - 'Dimension: 235 × 130 mm, tolerance: ±10 mm.'
+- sku: '6115'
+  label:
+    en: Thigh
+  specifications:
+    en:
+    - 'Dimension: 340 × 170 mm, tolerance: ±10 mm.'
+description:
+  en: ''
+features:
+  en:
+  - 'Material: Made of PVC with good flexibility.'
+  - 'Tubing Structure: Single-tube design for easy connection to the matching inflation tubing.'
+  - 'Application: Inflation bladder for sphygmomanometer cuffs, compatible with cuffs of corresponding
+    sizes.'
+images:
+- role: hero
+  file: images/hero.webp
+  alt:
+    en: PVC Single-Tube Inflation Bladder
+  sourceType: catalogue-extracted
+editorialNotes:
+- Corrected the duplicated final letter in “Bladderr”.
+sortOrder: 300

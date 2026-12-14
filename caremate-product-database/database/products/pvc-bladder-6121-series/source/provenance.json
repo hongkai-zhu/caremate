@@ -1,0 +1,37 @@
+{
+  "document": "Catalogue of Caremate20201201.pdf",
+  "pdfPages": [
+    5
+  ],
+  "cataloguePages": [
+    10
+  ],
+  "textExtraction": "Original PDF text layer, verified against the page layout.",
+  "notes": [],
+  "productId": "pvc-bladder-6121-series",
+  "imageSources": [
+    {
+      "pdfPage": 5,
+      "ordinal": 6,
+      "xref": 484579,
+      "sourcePixelDimensions": [
+        1209,
+        1539
+      ],
+      "sourceNormalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-05_img-06_xref-484579.webp",
+      "productFile": "images/hero.webp",
+      "cropBoxPixels": [
+        54,
+        122,
+        1109,
+        1485
+      ],
+      "paddingPixels": 34,
+      "outputPixelDimensions": [
+        1123,
+        1431
+      ]
+    }
+  ],
+  "sourceTextPolicy": "Shared content is stored once per family. Model-specific catalogue details are kept on their corresponding variants."
+}

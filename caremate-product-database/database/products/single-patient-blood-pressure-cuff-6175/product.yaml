@@ -1,0 +1,29 @@
+schemaVersion: 1
+id: single-patient-blood-pressure-cuff-6175
+slug: single-patient-blood-pressure-cuff-6175
+status: published
+reviewStatus: source-verified
+category: blood-pressure-accessories
+subcategory: blood-pressure-cuffs
+name:
+  en: Single-Patient Use Sphygmomanometer Cuff
+variants:
+- sku: '6175'
+description:
+  en: ''
+features:
+  en:
+  - 'Application: Single-patient use, meets patient-specific cuff requirements. Matching cuff for blood
+    pressure measurement with aneroid sphygmomanometers.'
+  - 'Size: Various cuff sizes customizable as requested.'
+  - 'Tubing: Single-tube / double-tube connections, selectable for different equipment.'
+images:
+- role: hero
+  file: images/hero.webp
+  alt:
+    en: Single-Patient Use Sphygmomanometer Cuff (6175)
+  sourceType: catalogue-extracted
+  modelSkus:
+  - '6175'
+editorialNotes: []
+sortOrder: 350

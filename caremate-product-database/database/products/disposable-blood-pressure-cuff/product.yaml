@@ -1,0 +1,43 @@
+schemaVersion: 1
+id: disposable-blood-pressure-cuff
+slug: disposable-blood-pressure-cuff
+status: published
+reviewStatus: source-verified-no-sku
+category: blood-pressure-accessories
+subcategory: blood-pressure-cuffs
+name:
+  en: Disposable Blood Pressure Cuff
+variants: []
+description:
+  en: ''
+features:
+  en:
+  - 'Latex-Free Material: Gentle material suitable for sensitive skin and helps reduce the risk of latex-related
+    allergic reactions.'
+  - 'Hygienic Single-Use Design: Designed for single-use to help reduce the risk of cross-infection.'
+  - 'Color-Coded Identification: Different colors correspond to different cuff sizes for convenient and
+    quick identification.'
+  - 'Integrated Structure: Integrated design, tested for airtightness to ensure inflation performance
+    and reliability during use.'
+  - 'Uniform Pressure Transmission: Provides uniform pneumatic pressure to support reliable blood pressure
+    measurement.'
+  - 'Multiple Size Options: Available in Infant, Child, Adult, Large Adult, and Adult Thigh sizes.'
+  - 'Product Application: Used in conjunction with electronic blood pressure monitors or blood pressure
+    measurement devices to measure patient blood pressure through cuff inflation and pressurization. Suitable
+    for single-patient blood pressure monitoring.'
+  - 'Applications: Suitable for hospitals, clinics, emergency departments, intensive care units, operating
+    rooms, and other medical care settings.'
+images:
+- role: hero
+  file: images/hero.webp
+  alt:
+    en: Disposable Blood Pressure Cuff
+  sourceType: catalogue-extracted
+- role: gallery
+  file: images/gallery-02.webp
+  alt:
+    en: Disposable Blood Pressure Cuff — Cuff size range
+  sourceType: catalogue-extracted
+editorialNotes:
+- No model number is printed for this product.
+sortOrder: 410

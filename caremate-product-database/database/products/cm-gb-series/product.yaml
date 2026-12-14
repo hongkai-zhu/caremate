@@ -1,0 +1,39 @@
+schemaVersion: 1
+id: cm-gb-series
+slug: cm-gb-series
+status: published
+reviewStatus: source-verified-shared-images
+category: patient-care
+subcategory: patient-transfer
+name:
+  en: Medical Transfer Belt / Gait Belt
+variants:
+- sku: CM-GB60
+- sku: CM-GB72
+description:
+  en: ''
+features:
+  en:
+  - 'Comfortable Material: Made of soft and breathable cotton-polyester blended fabric to enhance wearing
+    comfort.'
+  - 'Quick-Release Buckle: Equipped with a nickel-plated quick-release buckle for convenient fastening
+    and unfastening.'
+  - 'High Tensile Strength: Tensile strength of not less than 1500 N, enhancing the structural strength
+    of the product.'
+  - 'Reinforced Stitching: Stress-bearing areas are reinforced with bar-tack stitching to improve product
+    strength and durability.'
+  - 'Multiple Options: Available in two sizes and equipped with woven labels for easy identification.'
+  - 'Design: Specifically designed to assist caregivers in providing patient care during walking, standing,
+    and transfer activities.'
+  - 'Applications: Suitable for routine patient care and rehabilitation assistance settings.'
+images:
+- role: hero
+  file: images/hero.webp
+  alt:
+    en: Medical Transfer Belt / Gait Belt (CM-GB60)
+  sourceType: catalogue-extracted
+  modelSkus:
+  - CM-GB60
+editorialNotes:
+- The photo label reads 60 inches. No separate 72-inch photo is provided.
+sortOrder: 470

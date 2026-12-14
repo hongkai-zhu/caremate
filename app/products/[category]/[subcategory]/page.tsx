@@ -41,7 +41,7 @@ export async function generateMetadata({
 
   return {
     title: `${subcategory.name} | ${category.name.en} | Caremate`,
-    description: `Browse ${subcategory.productCount} Caremate ${subcategory.name.toLowerCase()} product families and their available models.`,
+    description: `Explore Caremate ${subcategory.name.toLowerCase()} and compare available models and specifications.`,
   }
 }
 
@@ -70,14 +70,14 @@ export default async function SubcategoryPage({ params }: SubcategoryPageProps) 
           <p className="mb-3 text-xs font-medium uppercase tracking-[0.2em] text-primary-foreground/70">
             {category.name.en}
           </p>
-          <h1 className="text-3xl font-light md:text-5xl">{subcategory.name}</h1>
+          <h1 className="text-3xl font-light wrap-break-word md:text-5xl">{subcategory.name}</h1>
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-primary-foreground/80 md:text-lg">
             View product images, available models, features, and specifications for
             every Caremate product family in this group.
           </p>
           <p className="mt-6 text-sm text-primary-foreground/70">
             {subcategory.productCount} {subcategory.productCount === 1 ? "product family" : "product families"}
-            {subcategory.skuCount > 0 && ` · ${subcategory.skuCount} models`}
+            {subcategory.skuCount > 0 && ` · ${subcategory.skuCount} ${subcategory.skuCount === 1 ? "model" : "models"}`}
           </p>
         </div>
       </section>

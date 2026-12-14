@@ -1,0 +1,61 @@
+schemaVersion: 1
+id: aneroid-cuff-6211-series
+slug: aneroid-cuff-6211-series
+status: published
+reviewStatus: source-verified-shared-images
+category: blood-pressure-accessories
+subcategory: blood-pressure-cuffs
+name:
+  en: Aneroid Sphygmomanometer Cuff
+variants:
+- sku: '6211'
+  label:
+    en: Infant
+  specifications:
+    en:
+    - 260×80 mm, arm circumference 13.5–19.5 cm.
+- sku: '6212'
+  label:
+    en: Child
+  specifications:
+    en:
+    - 330×110 mm, arm circumference 18.4–26.7 cm.
+- sku: '6213'
+  label:
+    en: Adult
+  specifications:
+    en:
+    - 520×140 mm, arm circumference 25.4–40.6 cm.
+- sku: '6214'
+  label:
+    en: Large Adult
+  specifications:
+    en:
+    - 620×170 mm, arm circumference 34.3–50.8 cm.
+- sku: '6215'
+  label:
+    en: Thigh
+  specifications:
+    en:
+    - 800×200 mm, thigh circumference 40.6–66.0 cm.
+description:
+  en: ''
+features:
+  en:
+  - 'Material: Durable polyester fabric for routine medical use.'
+  - 'Sizes: Infant, Child, Adult, Large Adult, Thigh.'
+  - 'Color: Multiple colors available.'
+  - 'Application: Matching/replacement cuff for home blood pressure monitors.'
+images:
+- role: hero
+  file: images/hero.webp
+  alt:
+    en: Aneroid Sphygmomanometer Cuff
+  sourceType: catalogue-extracted
+- role: gallery
+  file: images/gallery-02.webp
+  alt:
+    en: Aneroid Sphygmomanometer Cuff — Available colors
+  sourceType: catalogue-extracted
+editorialNotes: []
+sortOrder: 360

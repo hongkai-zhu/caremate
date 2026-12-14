@@ -1,0 +1,38 @@
+schemaVersion: 1
+id: cm-fw-series
+slug: cm-fw-series
+status: published
+reviewStatus: source-verified-shared-images
+category: patient-care
+subcategory: pressure-relief
+name:
+  en: Foam Wedge
+variants:
+- sku: CM-FW23
+- sku: CM-FW24
+description:
+  en: ''
+features:
+  en:
+  - 'High-Density Foam Core: Made of high-density PU foam, providing stable and continuous support.'
+  - 'Durable Cover: The outer layer is made of PVC synthetic leather, with Pongee (polyester pongee) fabric
+    on the back, featuring liquid resistance, easy cleaning, and anti-slip properties.'
+  - 'Inclined Support Design: Helps maintain proper body alignment and positioning of patients.'
+  - 'Non-Slip Bottom Surface: Features a textured anti-slip design on the bottom to help prevent displacement
+    during use.'
+  - 'Comfortable Edges: Features rounded edges to help reduce localized pressure points and improve comfort.'
+  - 'Lightweight Structure: Lightweight design for convenient handling, positioning, and storage.'
+  - 'Vacuum-Sealed Packaging: Packaging integrity can be maintained for more than 7 days, and the product
+    fully recovers its expanded shape within 1 minute after opening. The packaging saves storage space.
+    Each wedge is individually packaged for hygienic use.'
+  - 'Applications: Suitable for patient care, rehabilitation, and routine medical care settings.'
+images:
+- role: hero
+  file: images/hero.webp
+  alt:
+    en: Foam Wedge
+  sourceType: catalogue-extracted
+editorialNotes:
+- The PDF does not assign a firmness or dimensions to either model.
+- Corrected the grammar of the final packaging sentence.
+sortOrder: 420

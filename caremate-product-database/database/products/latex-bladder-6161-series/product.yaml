@@ -1,0 +1,56 @@
+schemaVersion: 1
+id: latex-bladder-6161-series
+slug: latex-bladder-6161-series
+status: published
+reviewStatus: source-verified-shared-images
+category: blood-pressure-accessories
+subcategory: bladders
+name:
+  en: Latex Double-Tube Inflation Bladder
+variants:
+- sku: '6161'
+  label:
+    en: Infant
+  specifications:
+    en:
+    - 'Dimension: 115 × 55 mm, tolerance: ±10 mm.'
+- sku: '6162'
+  label:
+    en: Child
+  specifications:
+    en:
+    - 'Dimension: 175 × 80 mm, tolerance: ±10 mm.'
+- sku: '6163'
+  label:
+    en: Adult
+  specifications:
+    en:
+    - 'Dimension: 215 × 120 mm, tolerance: ±10 mm.'
+- sku: '6164'
+  label:
+    en: Large Adult
+  specifications:
+    en:
+    - 'Dimension: 310 × 140 mm, tolerance: ±10 mm.'
+- sku: '6165'
+  label:
+    en: Thigh
+  specifications:
+    en:
+    - 'Dimension: 340 × 170 mm, tolerance: ±10 mm.'
+description:
+  en: ''
+features:
+  en:
+  - 'Material: Made of latex with good elasticity and flexibility.'
+  - 'Tubing Structure: Double-tube design, suitable for double-tube aneroid sphygmomanometer cuffs.'
+  - 'Application: Inflation bladder inside sphygmomanometer cuffs, compatible with double-tube aneroid
+    sphygmomanometer cuffs of corresponding sizes.'
+images:
+- role: hero
+  file: images/hero.webp
+  alt:
+    en: Latex Double-Tube Inflation Bladder
+  sourceType: catalogue-extracted
+editorialNotes: []
+sortOrder: 330

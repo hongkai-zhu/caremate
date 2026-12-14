@@ -2,19 +2,11 @@
 
 import Link from "next/link"
 import { useState } from "react"
-import { ChevronDown, Search, MapPin, Menu, X } from "lucide-react"
+import { ChevronDown, MapPin, Menu, X } from "lucide-react"
 import { cn } from "@/lib/utils"
 import Image from "next/image"
-
-const productCategories = [
-  { name: "All Products", href: "/products" },
-  { name: "Blood Pressure Monitoring", href: "/products/blood-pressure-monitoring" },
-  { name: "Compression Therapy", href: "/products/compression-therapy" },
-  { name: "Stethoscopes", href: "/products/stethoscopes" },
-  { name: "Blood Pressure Accessories", href: "/products/blood-pressure-accessories" },
-  { name: "Stethoscope Accessories", href: "/products/stethoscope-accessories" },
-  { name: "Patient Care", href: "/products/patient-care" },
-]
+import { ProductSearch } from "@/components/products/product-search"
+import type { ProductSearchEntry } from "@/lib/product-search"
 
 const solutionCategories = [
   { name: "Hospital Solutions", href: "/solutions#hospital" },
@@ -30,14 +22,16 @@ const aboutCategories = [
   { name: "Leadership Team", href: "/about#team" },
 ]
 
-const navItems = [
-  { name: "Products", href: "/products", dropdown: productCategories },
-  //{ name: "Solutions", href: "/solutions", dropdown: solutionCategories },
-  { name: "About", href: "/about", dropdown: aboutCategories },
-  { name: "Contact", href: "/contact", dropdown: null },
-]
-
-export function Header() {
+export function Header({ searchProducts, categories }: {
+  searchProducts: ProductSearchEntry[]
+  categories: { name: string; href: string }[]
+}) {
+  const navItems = [
+    { name: "Products", href: "/products", dropdown: [{ name: "All Products", href: "/products" }, ...categories] },
+    //{ name: "Solutions", href: "/solutions", dropdown: solutionCategories },
+    { name: "About", href: "/about", dropdown: aboutCategories },
+    { name: "Contact", href: "/contact", dropdown: null },
+  ]
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null)
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
 
@@ -59,6 +53,7 @@ export function Header() {
               alt="Caremate Medical Device"
               width={220}
               height={60}
+              className="h-auto w-40 sm:w-[220px]"
               priority
             />
           </Link>
@@ -104,9 +99,13 @@ export function Header() {
 
           {/* Right Side Actions */}
           <div className="flex items-center gap-2">
-            <button className="hidden lg:flex items-center justify-center w-10 h-10 bg-primary text-primary-foreground hover:bg-primary/90 transition-colors">
-              <Search className="w-5 h-5" />
-            </button>
+            <ProductSearch
+              products={searchProducts}
+              onOpen={() => {
+                setActiveDropdown(null)
+                setMobileMenuOpen(false)
+              }}
+            />
             <Link
               href="/contact"
               className="hidden lg:flex items-center gap-2 px-4 py-2 text-sm font-medium text-foreground hover:text-primary transition-colors"

@@ -1,0 +1,30 @@
+schemaVersion: 1
+id: cuff-6280
+slug: cuff-6280
+status: published
+reviewStatus: source-verified
+category: blood-pressure-accessories
+subcategory: blood-pressure-cuffs
+name:
+  en: D-Ring Bound-Edge Sphygmomanometer Cuff
+variants:
+- sku: '6280'
+description:
+  en: ''
+features:
+  en:
+  - 'Material: Durable polyester fabric for routine medical use.'
+  - 'Size: Adult, 500 × 150 mm.'
+  - 'Fastening Structure: With metal D-ring for easy positioning.'
+  - 'Fastening Method: Hook-and-loop closure, easy adjustment and firm attachment.'
+  - 'Application: Matching/replacement cuff for home blood pressure monitors.'
+images:
+- role: hero
+  file: images/hero.webp
+  alt:
+    en: D-Ring Bound-Edge Sphygmomanometer Cuff (6280)
+  sourceType: catalogue-extracted
+  modelSkus:
+  - '6280'
+editorialNotes: []
+sortOrder: 370

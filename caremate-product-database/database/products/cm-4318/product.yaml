@@ -1,0 +1,30 @@
+schemaVersion: 1
+id: cm-4318
+slug: cm-4318
+status: published
+reviewStatus: source-verified
+category: stethoscopes
+subcategory: pediatric-stethoscopes
+name:
+  en: Neonatal Stethoscope
+variants:
+- sku: CM-4318
+description:
+  en: ''
+features:
+  en:
+  - 'Diaphragm: Features a uniquely raised diaphragm design to help enhance sound amplification and improve
+    auscultation sensitivity.'
+  - 'Chestpiece: Made of zinc alloy, with a specially designed chestpiece for neonatal auscultation requirements.'
+  - 'Sound Tubing: Equipped with PVC Y-shaped acoustic tubing for sound transmission.'
+  - 'Applications: Suitable for neonatal clinical auscultation and medical examinations.'
+images:
+- role: hero
+  file: images/hero.webp
+  alt:
+    en: Neonatal Stethoscope (CM-4318)
+  sourceType: catalogue-extracted
+  modelSkus:
+  - CM-4318
+editorialNotes: []
+sortOrder: 170

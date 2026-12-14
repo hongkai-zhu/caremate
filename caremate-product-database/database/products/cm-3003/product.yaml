@@ -1,0 +1,42 @@
+schemaVersion: 1
+id: cm-3003
+slug: cm-3003
+status: published
+reviewStatus: source-verified
+category: blood-pressure-monitoring
+subcategory: palm-sphygmomanometers
+name:
+  en: Palm-Type Aneroid Sphygmomanometer
+variants:
+- sku: CM-3003
+description:
+  en: ''
+features:
+  en:
+  - 'Precision Pressure Gauge: Ø50 mm dial, clear scale, range 0–300 mmHg.'
+  - 'Housing: Chrome-plated metal housing & handle, sturdy and elegant.'
+  - 'Zero Adjustable: Pointer zero can be calibrated with screwdriver.'
+  - 'Precision air release valve: Dual horizontal ports for bulb, screw-type valve for fine deflation
+    control.'
+  - 'Adult Cuff: Durable green cotton cuff with metal hanging ring.'
+  - 'Inflation System: Dual-tube design, PVC bulb, integrated latex bladder, with end valve for pressure
+    control.'
+  - 'Storage: Faux leather zipper case for storage & carry.'
+  - 'Application: For routine clinical and professional medical use.'
+images:
+- role: hero
+  file: images/hero.webp
+  alt:
+    en: Palm-Type Aneroid Sphygmomanometer (CM-3003)
+  sourceType: catalogue-extracted
+  modelSkus:
+  - CM-3003
+- role: instruction
+  file: images/gallery-02.webp
+  alt:
+    en: Palm-Type Aneroid Sphygmomanometer — Zero adjustment (CM-3003)
+  sourceType: catalogue-extracted
+  modelSkus:
+  - CM-3003
+editorialNotes: []
+sortOrder: 60

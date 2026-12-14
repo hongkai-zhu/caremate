@@ -1,0 +1,40 @@
+{
+  "document": "Catalogue of Caremate20201201.pdf",
+  "pdfPages": [
+    2
+  ],
+  "cataloguePages": [
+    4
+  ],
+  "textExtraction": "Original PDF text layer, verified against the page layout.",
+  "notes": [],
+  "productId": "cm-3212-50",
+  "imageSources": [
+    {
+      "pdfPage": 2,
+      "ordinal": 2,
+      "xref": 484543,
+      "sourcePixelDimensions": [
+        225,
+        328
+      ],
+      "sourceNormalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-02_img-02_xref-484543.webp",
+      "productFile": "images/hero.webp",
+      "cropBoxPixels": [
+        0,
+        0,
+        225,
+        328
+      ],
+      "paddingPixels": 8,
+      "outputPixelDimensions": [
+        241,
+        344
+      ],
+      "modelSkus": [
+        "CM-3212-50"
+      ]
+    }
+  ],
+  "sourceTextPolicy": "Shared content is stored once per family. Model-specific catalogue details are kept on their corresponding variants."
+}

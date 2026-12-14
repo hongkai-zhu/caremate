@@ -1,0 +1,31 @@
+schemaVersion: 1
+id: bulb-6411
+slug: bulb-6411
+status: published
+reviewStatus: source-verified
+category: blood-pressure-accessories
+subcategory: inflation-bulbs
+name:
+  en: PVC Ribbed Inflation Bulb
+variants:
+- sku: '6411'
+description:
+  en: ''
+features:
+  en:
+  - 'Material: Made of PVC material with good flexibility.'
+  - 'Surface Design: Features a ribbed surface design for easy gripping and operation.'
+  - 'Connection Structure: Equipped with a tapered metal end valve for convenient connection to the corresponding
+    inflation tubing.'
+  - 'Product Application: Suitable for the inflation system of aneroid sphygmomanometers, used to inflate
+    the blood pressure cuff.'
+images:
+- role: hero
+  file: images/hero.webp
+  alt:
+    en: PVC Ribbed Inflation Bulb (6411)
+  sourceType: catalogue-extracted
+  modelSkus:
+  - '6411'
+editorialNotes: []
+sortOrder: 260

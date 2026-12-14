@@ -1,0 +1,40 @@
+schemaVersion: 1
+id: cm-4158
+slug: cm-4158
+status: published
+reviewStatus: source-verified
+category: stethoscopes
+subcategory: sprague-rappaport-stethoscopes
+name:
+  en: Sprague-Rappaport Stethoscope
+variants:
+- sku: CM-4158
+description:
+  en: ''
+features:
+  en:
+  - 'Chestpiece: Zinc alloy construction with chrome-plated finish, meeting diverse auscultation needs.'
+  - 'Acoustic Performance: Superior sound conductivity for clear auscultation.'
+  - 'Sound Tubing: Thick-walled PVC acoustic tube, length 22 inches (approx. 56 cm).'
+  - '5-in-1 Accessories: Comes with a multifunctional 5-in-1 accessory kit for varied auscultation.'
+  - 'Ear Tips: Extra two pairs of soft ear tips for greater wearing comfort.'
+  - 'Color Options: Multiple color choices for tubing and chestpiece.'
+  - 'Packaging: Elegant premium gift box, ideal for display and storage.'
+  - 'Applications: For professional medical and clinical auscultation.'
+images:
+- role: hero
+  file: images/hero.webp
+  alt:
+    en: Sprague-Rappaport Stethoscope (CM-4158)
+  sourceType: catalogue-extracted
+  modelSkus:
+  - CM-4158
+- role: packaging
+  file: images/gallery-02.webp
+  alt:
+    en: Sprague-Rappaport Stethoscope — Boxed set (CM-4158)
+  sourceType: catalogue-extracted
+  modelSkus:
+  - CM-4158
+editorialNotes: []
+sortOrder: 180

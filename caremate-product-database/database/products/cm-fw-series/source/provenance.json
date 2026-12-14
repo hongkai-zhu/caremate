@@ -1,0 +1,40 @@
+{
+  "document": "Catalogue of Caremate20201201.pdf",
+  "pdfPages": [
+    8
+  ],
+  "cataloguePages": [
+    15
+  ],
+  "textExtraction": "Original PDF text layer, verified against the page layout.",
+  "notes": [
+    "The PDF does not assign a firmness or dimensions to either model.",
+    "Corrected the grammar of the final packaging sentence."
+  ],
+  "productId": "cm-fw-series",
+  "imageSources": [
+    {
+      "pdfPage": 8,
+      "ordinal": 1,
+      "xref": 472369,
+      "sourcePixelDimensions": [
+        850,
+        850
+      ],
+      "sourceNormalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-08_img-01_xref-472369.webp",
+      "productFile": "images/hero.webp",
+      "cropBoxPixels": [
+        42,
+        19,
+        806,
+        840
+      ],
+      "paddingPixels": 21,
+      "outputPixelDimensions": [
+        806,
+        863
+      ]
+    }
+  ],
+  "sourceTextPolicy": "Shared content is stored once per family. Model-specific catalogue details are kept on their corresponding variants."
+}

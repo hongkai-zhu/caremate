@@ -1,0 +1,35 @@
+schemaVersion: 1
+id: cm-4100-series
+slug: cm-4100-series
+status: published
+reviewStatus: source-verified
+category: stethoscopes
+subcategory: disposable-stethoscopes
+name:
+  en: Disposable Stethoscope
+variants:
+- sku: CM-4100
+description:
+  en: ''
+features:
+  en:
+  - 'Chestpiece: Made of plastic, lightweight and practical.'
+  - 'Binaural Tubes: Features a plastic binaural tube structure with an overall lightweight design for
+    convenient wearing.'
+  - 'Product Features: Ultra-lightweight design, suitable for single-patient use and pediatric medical
+    teaching purposes.'
+  - 'Sound Tubing: Equipped with PVC Y-shaped acoustic tubing for flexible and convenient use.'
+  - 'MRI Compatibility: Suitable for use in MRI environments.'
+  - 'Packaging: Individually packaged in a sealed plastic bag to ensure separate product storage.'
+  - 'Product Application: Used for clinical auscultation to assist healthcare professionals in listening
+    to patients'' heart sounds, lung sounds, and other internal body sounds.'
+images:
+- role: hero
+  file: images/hero.webp
+  alt:
+    en: Disposable Stethoscope (CM-4100)
+  sourceType: catalogue-extracted
+  modelSkus:
+  - CM-4100
+editorialNotes: []
+sortOrder: 140

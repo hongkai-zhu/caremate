@@ -1,0 +1,41 @@
+schemaVersion: 1
+id: inflatable-pressure-relief-seat-cushion
+slug: inflatable-pressure-relief-seat-cushion
+status: published
+reviewStatus: source-verified-shared-images
+category: patient-care
+subcategory: pressure-relief
+name:
+  en: Bubble Cushion
+variants:
+- sku: CM-BC1818
+- sku: CM-BC1818VL
+- sku: CM-BC2822
+- sku: CM-BC2822VL
+description:
+  en: ''
+features:
+  en:
+  - 'High-Quality PVC Material: Made of durable PVC material, suitable for daily use and easy maintenance.'
+  - 'Dimpled Breathable Design: The special air chamber structure helps redistribute sitting pressure
+    and promote air circulation around the buttocks and thighs.'
+  - 'Heat-Sealed Construction: Features a seamless heat-sealed edge design with reliable airtightness,
+    helping reduce air leakage during repeated inflation.'
+  - 'Pressure Relief: Helps redistribute localized body pressure, improve comfort, and assist in preventing
+    pressure injuries caused by prolonged sitting or bed rest.'
+  - 'Applications: Suitable for wheelchair users, long-term bedridden patients, individuals recovering
+    from hemorrhoid surgery, people experiencing lower back discomfort, and pregnant women requiring additional
+    sitting support.'
+images:
+- role: hero
+  file: images/hero.webp
+  alt:
+    en: Bubble Cushion — Cushion and hand pump
+  sourceType: catalogue-extracted
+- role: gallery
+  file: images/gallery-02.webp
+  alt:
+    en: Bubble Cushion
+  sourceType: catalogue-extracted
+editorialNotes: []
+sortOrder: 440

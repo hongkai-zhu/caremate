@@ -1,0 +1,31 @@
+schemaVersion: 1
+id: cm-1222
+slug: cm-1222
+status: published
+reviewStatus: source-verified
+category: blood-pressure-monitoring
+subcategory: aneroid-sphygmomanometers
+name:
+  en: Aneroid Sphygmomanometer
+variants:
+- sku: CM-1222
+description:
+  en: ''
+features:
+  en:
+  - 'Pressure Gauge: Range 0–300 mmHg, clear dial for easy reading.'
+  - 'Adult Cuff: Durable polyester, adjustable hook-and-loop fastener, snug & comfortable fit.'
+  - 'Inflation System: PVC / latex optional, fitted with air release valve and end valve for pressure
+    control.'
+  - 'Storage: Faux leather zipper case for storage and carrying.'
+  - 'Application: For routine clinical exams and general healthcare use.'
+images:
+- role: hero
+  file: images/hero.webp
+  alt:
+    en: Aneroid Sphygmomanometer (CM-1222)
+  sourceType: catalogue-extracted
+  modelSkus:
+  - CM-1222
+editorialNotes: []
+sortOrder: 10

@@ -1,0 +1,90 @@
+{
+  "document": "Catalogue of Caremate20201201.pdf",
+  "pdfPages": [
+    7
+  ],
+  "cataloguePages": [
+    13
+  ],
+  "textExtraction": "Original PDF text layer, verified against the page layout.",
+  "notes": [],
+  "productId": "cm-pi-pressure-infusor-series",
+  "imageSources": [
+    {
+      "pdfPage": 7,
+      "ordinal": 3,
+      "xref": 472363,
+      "sourcePixelDimensions": [
+        2752,
+        3816
+      ],
+      "sourceNormalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-07_img-03_xref-472363.webp",
+      "productFile": "images/hero.webp",
+      "cropBoxPixels": [
+        191,
+        70,
+        1693,
+        2311
+      ],
+      "paddingPixels": 56,
+      "outputPixelDimensions": [
+        1235,
+        1800
+      ],
+      "modelSkus": [
+        "CM-PI500"
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "ordinal": 4,
+      "xref": 472364,
+      "sourcePixelDimensions": [
+        935,
+        1339
+      ],
+      "sourceNormalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-07_img-04_xref-472364.webp",
+      "productFile": "images/gallery-02.webp",
+      "cropBoxPixels": [
+        171,
+        33,
+        836,
+        1329
+      ],
+      "paddingPixels": 32,
+      "outputPixelDimensions": [
+        729,
+        1360
+      ],
+      "modelSkus": [
+        "CM-PI1000"
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "ordinal": 5,
+      "xref": 472365,
+      "sourcePixelDimensions": [
+        1792,
+        2496
+      ],
+      "sourceNormalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-07_img-05_xref-472365.webp",
+      "productFile": "images/gallery-03.webp",
+      "cropBoxPixels": [
+        186,
+        89,
+        1542,
+        2260
+      ],
+      "paddingPixels": 54,
+      "outputPixelDimensions": [
+        1156,
+        1800
+      ],
+      "modelSkus": [
+        "CM-PI3000"
+      ]
+    }
+  ],
+  "sourceTextPolicy": "Shared content is stored once per family. Model-specific catalogue details are kept on their corresponding variants."
+}

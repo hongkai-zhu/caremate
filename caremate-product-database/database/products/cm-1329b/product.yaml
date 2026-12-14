@@ -1,0 +1,32 @@
+schemaVersion: 1
+id: cm-1329b
+slug: cm-1329b
+status: published
+reviewStatus: source-verified
+category: blood-pressure-monitoring
+subcategory: aneroid-sphygmomanometers
+name:
+  en: Clock Model Aneroid Sphygmomanometer
+variants:
+- sku: CM-1329B
+description:
+  en: ''
+features:
+  en:
+  - 'Pressure Gauge: Large dial, clear scale, range 0–300 mmHg.'
+  - 'Housing: Lightweight ABS plastic housing.'
+  - 'Connecting Tube: Coiled tube, max extended length 2 m, flexible to use.'
+  - 'Adult Cuff: Polyester cuff with D-ring and adjustable hook-and-loop fastener, comfortable fit.'
+  - 'Inflation System: Standard PVC system with air release valve & end valve for pressure control.'
+  - 'Product Design: Clock-style structure, easy to place and operate.'
+  - 'Application: For routine blood pressure measurement in hospitals, clinics and medical institutions.'
+images:
+- role: hero
+  file: images/hero.webp
+  alt:
+    en: Clock Model Aneroid Sphygmomanometer (CM-1329B)
+  sourceType: catalogue-extracted
+  modelSkus:
+  - CM-1329B
+editorialNotes: []
+sortOrder: 90

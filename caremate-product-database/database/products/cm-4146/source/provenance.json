@@ -1,0 +1,67 @@
+{
+  "document": "Catalogue of Caremate20201201.pdf",
+  "pdfPages": [
+    4
+  ],
+  "cataloguePages": [
+    7
+  ],
+  "textExtraction": "Original PDF text layer, verified against the page layout.",
+  "notes": [
+    "Corrected spacing, capitalization and punctuation in the tubing, ear tips and spare accessories text."
+  ],
+  "productId": "cm-4146",
+  "imageSources": [
+    {
+      "pdfPage": 4,
+      "ordinal": 2,
+      "xref": 484562,
+      "sourcePixelDimensions": [
+        516,
+        447
+      ],
+      "sourceNormalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-04_img-02_xref-484562.webp",
+      "productFile": "images/hero.webp",
+      "cropBoxPixels": [
+        7,
+        19,
+        514,
+        440
+      ],
+      "paddingPixels": 13,
+      "outputPixelDimensions": [
+        533,
+        447
+      ],
+      "modelSkus": [
+        "CM-4146"
+      ]
+    },
+    {
+      "pdfPage": 4,
+      "ordinal": 5,
+      "xref": 484565,
+      "sourcePixelDimensions": [
+        264,
+        131
+      ],
+      "sourceNormalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-04_img-05_xref-484565.webp",
+      "productFile": "images/gallery-02.webp",
+      "cropBoxPixels": [
+        1,
+        7,
+        263,
+        128
+      ],
+      "paddingPixels": 7,
+      "outputPixelDimensions": [
+        276,
+        135
+      ],
+      "modelSkus": [
+        "CM-4146"
+      ]
+    }
+  ],
+  "sourceTextPolicy": "Shared content is stored once per family. Model-specific catalogue details are kept on their corresponding variants."
+}

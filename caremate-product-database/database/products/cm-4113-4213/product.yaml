@@ -1,0 +1,38 @@
+schemaVersion: 1
+id: cm-4113-4213
+slug: cm-4113-4213
+status: published
+reviewStatus: source-verified-shared-images
+category: stethoscopes
+subcategory: general-stethoscopes
+name:
+  en: Double-Head Stethoscope
+variants:
+- sku: CM-4113
+  label:
+    en: Adult
+  specifications:
+    en:
+    - Chestpiece diameter of 47 mm, suitable for adult auscultation.
+- sku: CM-4213
+  label:
+    en: Pediatric
+  specifications:
+    en:
+    - Chestpiece diameter of 33 mm, suitable for pediatric auscultation.
+description:
+  en: ''
+features:
+  en:
+  - 'Chestpiece: Features a silver-colored aluminum alloy double-sided chestpiece, available with oxidized
+    or anodized surface finishes.'
+  - 'Sound Tubing: Equipped with standard PVC Y-shaped acoustic tubing with good flexibility.'
+  - 'Applications: Suitable for routine clinical auscultation and medical examinations.'
+images:
+- role: hero
+  file: images/hero.webp
+  alt:
+    en: Double-Head Stethoscope
+  sourceType: catalogue-extracted
+editorialNotes: []
+sortOrder: 150

@@ -1,0 +1,40 @@
+{
+  "document": "Catalogue of Caremate20201201.pdf",
+  "pdfPages": [
+    5
+  ],
+  "cataloguePages": [
+    9
+  ],
+  "textExtraction": "Original PDF text layer, verified against the page layout.",
+  "notes": [],
+  "productId": "gauge-6017",
+  "imageSources": [
+    {
+      "pdfPage": 5,
+      "ordinal": 7,
+      "xref": 484580,
+      "sourcePixelDimensions": [
+        1047,
+        1436
+      ],
+      "sourceNormalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-05_img-07_xref-484580.webp",
+      "productFile": "images/hero.webp",
+      "cropBoxPixels": [
+        207,
+        204,
+        861,
+        1317
+      ],
+      "paddingPixels": 28,
+      "outputPixelDimensions": [
+        710,
+        1169
+      ],
+      "modelSkus": [
+        "6017"
+      ]
+    }
+  ],
+  "sourceTextPolicy": "Shared content is stored once per family. Model-specific catalogue details are kept on their corresponding variants."
+}

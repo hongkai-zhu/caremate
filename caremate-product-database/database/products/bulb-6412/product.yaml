@@ -1,0 +1,30 @@
+schemaVersion: 1
+id: bulb-6412
+slug: bulb-6412
+status: published
+reviewStatus: source-verified
+category: blood-pressure-accessories
+subcategory: inflation-bulbs
+name:
+  en: Latex Inflation Bulb
+variants:
+- sku: '6412'
+description:
+  en: ''
+features:
+  en:
+  - 'Material: Made of latex material with good elasticity and flexibility.'
+  - 'Connection Structure: Equipped with an end valve for convenient connection to the corresponding inflation
+    tubing.'
+  - 'Product Application: Suitable for the inflation system of aneroid sphygmomanometers, used to inflate
+    the blood pressure cuff.'
+images:
+- role: hero
+  file: images/hero.webp
+  alt:
+    en: Latex Inflation Bulb (6412)
+  sourceType: catalogue-extracted
+  modelSkus:
+  - '6412'
+editorialNotes: []
+sortOrder: 270

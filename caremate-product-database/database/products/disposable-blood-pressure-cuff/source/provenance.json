@@ -1,0 +1,61 @@
+{
+  "document": "Catalogue of Caremate20201201.pdf",
+  "pdfPages": [
+    7
+  ],
+  "cataloguePages": [
+    14
+  ],
+  "textExtraction": "Original PDF text layer, verified against the page layout.",
+  "notes": [
+    "No model number is printed for this product."
+  ],
+  "productId": "disposable-blood-pressure-cuff",
+  "imageSources": [
+    {
+      "pdfPage": 7,
+      "ordinal": 2,
+      "xref": 472362,
+      "sourcePixelDimensions": [
+        1221,
+        729
+      ],
+      "sourceNormalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-07_img-02_xref-472362.webp",
+      "productFile": "images/hero.webp",
+      "cropBoxPixels": [
+        18,
+        16,
+        1189,
+        729
+      ],
+      "paddingPixels": 29,
+      "outputPixelDimensions": [
+        1229,
+        771
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "ordinal": 1,
+      "xref": 472361,
+      "sourcePixelDimensions": [
+        9210,
+        6617
+      ],
+      "sourceNormalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-07_img-01_xref-472361.webp",
+      "productFile": "images/gallery-02.webp",
+      "cropBoxPixels": [
+        64,
+        240,
+        2355,
+        1522
+      ],
+      "paddingPixels": 57,
+      "outputPixelDimensions": [
+        1800,
+        1045
+      ]
+    }
+  ],
+  "sourceTextPolicy": "Shared content is stored once per family. Model-specific catalogue details are kept on their corresponding variants."
+}

@@ -1,0 +1,37 @@
+{
+  "document": "Catalogue of Caremate20201201.pdf",
+  "pdfPages": [
+    6
+  ],
+  "cataloguePages": [
+    11
+  ],
+  "textExtraction": "Original PDF text layer, verified against the page layout.",
+  "notes": [],
+  "productId": "latex-bladder-6161-series",
+  "imageSources": [
+    {
+      "pdfPage": 6,
+      "ordinal": 2,
+      "xref": 472350,
+      "sourcePixelDimensions": [
+        200,
+        117
+      ],
+      "sourceNormalizedFile": "database/sources/catalogue-caremate-20201201/raw-images/pdf-page-06_img-02_xref-472350.webp",
+      "productFile": "images/hero.webp",
+      "cropBoxPixels": [
+        0,
+        0,
+        200,
+        117
+      ],
+      "paddingPixels": 5,
+      "outputPixelDimensions": [
+        210,
+        127
+      ]
+    }
+  ],
+  "sourceTextPolicy": "Shared content is stored once per family. Model-specific catalogue details are kept on their corresponding variants."
+}

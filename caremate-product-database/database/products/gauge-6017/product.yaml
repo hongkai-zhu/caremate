@@ -1,0 +1,32 @@
+schemaVersion: 1
+id: gauge-6017
+slug: gauge-6017
+status: published
+reviewStatus: source-verified
+category: blood-pressure-accessories
+subcategory: gauges
+name:
+  en: Luminous Aneroid Sphygmomanometer Gauge
+variants:
+- sku: '6017'
+description:
+  en: ''
+features:
+  en:
+  - 'Dial Design: Features a black luminous dial with a measurement range of 0–300 mmHg. The scale and
+    pointer are clear and prominent for convenient reading of measurement values.'
+  - 'Scale Graduation: 2 mmHg, facilitating accurate reading of pressure changes.'
+  - 'Measurement Accuracy: ±3 mmHg.'
+  - 'Weight: Available in two specifications: 95 g and 120 g.'
+  - 'Product Application: Suitable for assembly and replacement during the repair and maintenance of aneroid
+    sphygmomanometers.'
+images:
+- role: hero
+  file: images/hero.webp
+  alt:
+    en: Luminous Aneroid Sphygmomanometer Gauge (6017)
+  sourceType: catalogue-extracted
+  modelSkus:
+  - '6017'
+editorialNotes: []
+sortOrder: 250

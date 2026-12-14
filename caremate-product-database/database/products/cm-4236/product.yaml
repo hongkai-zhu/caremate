@@ -1,0 +1,42 @@
+schemaVersion: 1
+id: cm-4236
+slug: cm-4236
+status: published
+reviewStatus: source-verified
+category: stethoscopes
+subcategory: pediatric-stethoscopes
+name:
+  en: Pediatric Stainless Steel Stethoscope
+variants:
+- sku: CM-4236
+description:
+  en: ''
+features:
+  en:
+  - 'Chestpiece: Stainless steel build with non-chill rim and high-performance diaphragm for comfortable
+    pediatric auscultation.'
+  - 'Sound Tubing: Thick-walled PVC Y-type acoustic tubing, flexible and durable, delivering stable sound
+    transmission.'
+  - 'Binaural Tubes: Anatomically engineered for a snug, comfortable ear fit.'
+  - 'Ear Tips: Includes hard ear tips and soft screw-on ear tips to accommodate different preferences.'
+  - 'Spare Accessories: Extra one pair of hard ear tips, one pair of soft screw-on ear tips and one spare
+    diaphragm for easy replacement.'
+  - 'Intended Users: Pediatric stethoscope, designed for children, for clinical auscultation and professional
+    medical checks.'
+images:
+- role: hero
+  file: images/hero.webp
+  alt:
+    en: Pediatric Stainless Steel Stethoscope (CM-4236)
+  sourceType: catalogue-extracted
+  modelSkus:
+  - CM-4236
+- role: packaging
+  file: images/gallery-02.webp
+  alt:
+    en: Pediatric Stainless Steel Stethoscope — Boxed set (CM-4236)
+  sourceType: catalogue-extracted
+  modelSkus:
+  - CM-4236
+editorialNotes: []
+sortOrder: 220

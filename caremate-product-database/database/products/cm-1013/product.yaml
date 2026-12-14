@@ -1,0 +1,36 @@
+schemaVersion: 1
+id: cm-1013
+slug: cm-1013
+status: published
+reviewStatus: source-verified
+category: blood-pressure-monitoring
+subcategory: aneroid-sphygmomanometers
+name:
+  en: Mobile Aneroid Sphygmomanometer
+variants:
+- sku: CM-1013
+description:
+  en: ''
+features:
+  en:
+  - 'Pressure Gauge: 0–300 mmHg range, clear scale for easy reading.'
+  - 'Stand: Two-section column, height adjustable 110–150 cm.'
+  - 'Storage Basket: Metal basket for storing the blood pressure cuff.'
+  - 'Connecting Tube: Coiled tube, max extended length 2 m.'
+  - 'Base: Features a five-pronged mobile base equipped with five casters and locking mechanisms for convenient
+    equipment mobility and secure positioning.'
+  - 'Adult Cuff: Durable polyester, adjustable hook-and-loop fastener for comfortable fitting.'
+  - 'Inflation System: Standard PVC/latex inflation set with air release valve and end valve for pressure
+    control.'
+  - 'Application: For blood pressure measurement in hospitals and clinics, for routine and mobile clinical
+    use.'
+images:
+- role: hero
+  file: images/hero.webp
+  alt:
+    en: Mobile Aneroid Sphygmomanometer (CM-1013)
+  sourceType: catalogue-extracted
+  modelSkus:
+  - CM-1013
+editorialNotes: []
+sortOrder: 80

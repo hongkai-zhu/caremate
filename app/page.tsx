@@ -2,12 +2,13 @@ import Image from "next/image"
 import Link from "next/link"
 import { ArrowRight } from "lucide-react"
 import { CertificationsSection } from "@/components/certifications-section"
+import { catalogueUrl } from "@/lib/catalogue"
 
 const productCategories = [
   { name: "All Products", href: "/products" },
   { name: "Stethoscopes", href: "/products/stethoscopes" },
   { name: "Blood Pressure Monitors", href: "/products/blood-pressure-monitoring" },
-  { name: "Pressure Infusor Bags", href: "/products/patient-care/pressure-infusors" },
+  { name: "Pressure Infuser Bags", href: "/products/patient-care/pressure-infusors" },
   { name: "DVT Sleeves", href: "/products/compression-therapy/dvt-compression-sleeves" },
 ]
 
@@ -27,8 +28,8 @@ const featuredProducts = [
     reverse: true,
   },
   {
-    title: "Pressure Infusor Bags",
-    description: "Our pressure infusor bags are designed for fast, controlled fluid delivery in emergency, surgical, and critical care settings. Built with durable materials and an easy-to-read pressure gauge, they provide reliable performance for a wide range of clinical applications.",
+    title: "Pressure Infuser Bags",
+    description: "Our pressure infuser bags are designed for fast, controlled fluid delivery in emergency, surgical, and critical care settings. Built with durable materials and an easy-to-read pressure gauge, they provide reliable performance for a wide range of clinical applications.",
     image: "/images/pressure-infusor-bag.jpg",
     href: "/products/patient-care/pressure-infusors/cm-pi-pressure-infusor-series",
     reverse: false,
@@ -53,7 +54,8 @@ export default function HomePage() {
             Explore our latest product catalogue
           </p>
           <Link
-            href="/files/maincatalogue.pdf"
+            href={catalogueUrl}
+            prefetch={false}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center px-4 py-2 bg-primary text-primary-foreground hover:bg-primary/90 transition-colors"
@@ -65,16 +67,29 @@ export default function HomePage() {
       
       {/* Hero Section */}
       <section className="relative">
-        <div className="relative h-[200px] md:h-[500px] lg:h-[550px]">
-          <Image
-            src="/images/hero-doctor.jpg"
-            alt="Healthcare professional with medical equipment"
-            fill
-            className="object-cover"
-            priority
+        <picture>
+          <source
+            media="(max-width: 639px)"
+            srcSet="/images/home-hero-mobile.webp"
+            width={600}
+            height={630}
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-background/30 to-transparent" />
-        </div>
+          <source
+            media="(max-width: 1199px)"
+            srcSet="/images/home-hero-tablet.webp"
+            width={1136}
+            height={416}
+          />
+          <Image
+            src="/images/home-hero.webp"
+            alt="Caremate — Care that stays by your side. Pressure infuser bag, DVT compression sleeve, stethoscope and aneroid sphygmomanometer."
+            width={1920}
+            height={330}
+            className="block h-auto w-full"
+            loading="eager"
+            fetchPriority="high"
+          />
+        </picture>
         
         {/* Blue Banner */}
         <div className="bg-primary py-6 px-4">

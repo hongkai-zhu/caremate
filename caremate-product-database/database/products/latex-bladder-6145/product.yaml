@@ -1,0 +1,32 @@
+schemaVersion: 1
+id: latex-bladder-6145
+slug: latex-bladder-6145
+status: published
+reviewStatus: source-verified
+category: blood-pressure-accessories
+subcategory: bladders
+name:
+  en: Latex Merged Double-Tube Inflation Bladder
+variants:
+- sku: '6145'
+  label:
+    en: Adult
+description:
+  en: ''
+features:
+  en:
+  - 'Material: Made of latex with good elasticity and flexibility.'
+  - 'Tubing Structure: Merged double-tube design, suitable for double-tube aneroid sphygmomanometers.'
+  - 'Product Specifications: Adult size, dimension: 220 × 120 mm ±10 mm.'
+  - 'Application: Inflation bladder inside sphygmomanometer cuffs, compatible with adult-size double-tube
+    aneroid sphygmomanometer cuffs.'
+images:
+- role: hero
+  file: images/hero.webp
+  alt:
+    en: Latex Merged Double-Tube Inflation Bladder (6145)
+  sourceType: catalogue-extracted
+  modelSkus:
+  - '6145'
+editorialNotes: []
+sortOrder: 340

@@ -437,7 +437,7 @@
       },
       "images": [
         {
-          "role": "hero",
+          "role": "gallery",
           "file": "products/cm-1329a/images/hero.webp",
           "alt": {
             "en": "Wall Model Aneroid Sphygmomanometer (CM-1329A)"
@@ -449,7 +449,7 @@
           "contentHash": "96875bb7805b0dcfc56a34c2cabc7c3208017073402f240bc0b8c7db9e8b04f9"
         },
         {
-          "role": "gallery",
+          "role": "hero",
           "file": "products/cm-1329a/images/gallery-02.webp",
           "alt": {
             "en": "Wall Model Aneroid Sphygmomanometer — Wall mount and coiled tube (CM-1329A)"

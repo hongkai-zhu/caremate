@@ -3,6 +3,11 @@ import Link from "next/link"
 import { ArrowRight } from "lucide-react"
 import { CertificationsSection } from "@/components/certifications-section"
 import { catalogueUrl } from "@/lib/catalogue"
+import { getCategoryCoverProduct, getHeroImage, getProductImageSrc } from "@/lib/products"
+
+function categoryCoverSrc(categoryId: string) {
+  return getProductImageSrc(getHeroImage(getCategoryCoverProduct(categoryId)))
+}
 
 const productCategories = [
   { name: "All Products", href: "/products" },
@@ -30,14 +35,16 @@ const featuredProducts = [
   {
     title: "Pressure Infuser Bags",
     description: "Our pressure infuser bags are designed for fast, controlled fluid delivery in emergency, surgical, and critical care settings. Built with durable materials and an easy-to-read pressure gauge, they provide reliable performance for a wide range of clinical applications.",
-    image: "/images/pressure-infusor-bag.jpg",
+    image: categoryCoverSrc("patient-care"),
+    fit: "object-contain",
     href: "/products/patient-care/pressure-infusors/cm-pi-pressure-infusor-series",
     reverse: false,
   },
   {
     title: "DVT Prevention Sleeves",
     description: "Our DVT compression sleeves feature a sleek, finished look with an extended design for optimal coverage. Function meets premium form, now available for all clinical applications.",
-    image: "/images/dvt-sleeve.jpg",
+    image: categoryCoverSrc("compression-therapy"),
+    fit: "object-contain",
     href: "/products/compression-therapy/dvt-compression-sleeves/cm-dvt-series",
     reverse: true,
   },
@@ -204,7 +211,7 @@ export default function HomePage() {
                     src={product.image}
                     alt={product.title}
                     fill
-                    className="object-cover"
+                    className={product.fit ?? "object-cover"}
                   />
                 </div>
               </div>

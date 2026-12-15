@@ -22,14 +22,14 @@ features:
   - 'Mounting Bracket: Wall bracket and fixing accessories for stable installation.'
   - 'Application: For routine blood pressure measurement in hospitals, clinics and medical institutions.'
 images:
-- role: hero
+- role: gallery
   file: images/hero.webp
   alt:
     en: Wall Model Aneroid Sphygmomanometer (CM-1329A)
   sourceType: catalogue-extracted
   modelSkus:
   - CM-1329A
-- role: gallery
+- role: hero
   file: images/gallery-02.webp
   alt:
     en: Wall Model Aneroid Sphygmomanometer — Wall mount and coiled tube (CM-1329A)

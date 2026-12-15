@@ -23,7 +23,7 @@
 
 ## 编辑产品
 
-在总表查到产品 ID 后，修改对应的 `product.yaml`，保留原有 `id` 和 `slug` 即可延续网址。主图使用 `images/hero.webp`，附图从 `images/gallery-02.webp` 开始。图片路径相对于该产品在 `public` 下的目录。
+在总表查到产品 ID 后，修改对应的 `product.yaml`，保留原有 `id` 和 `slug` 即可延续网址。图片路径相对于该产品在 `public` 下的目录。主图由 `role: hero` 指定，缩略图按 `images` 的顺序排列。例如 CM-1329A 用第二张图 `images/gallery-02.webp` 作封面，仍保留 View 2 的编号。
 
 - 公用说明写入 `description.en` 和 `features.en`。每个型号在 `variants` 中写一条，数字型号也要加引号，保持为字符串。
 - `label.en` 用于简短标签，`specifications.en` 用于该型号的具体规格。例见 [成人及儿科双面听诊器](database/products/cm-4113-4213/product.yaml)。

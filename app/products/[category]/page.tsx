@@ -117,7 +117,9 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
 
           <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
             {subcategories.map((subcategory) => {
-              const coverProduct = subcategory.products[0]
+              const coverProduct = subcategory.products.find(
+                (product) => product.id === content.featuredProductId,
+              ) ?? subcategory.products[0]
               const coverImage = getHeroImage(coverProduct)
 
               return (

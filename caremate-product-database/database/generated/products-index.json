@@ -2289,19 +2289,19 @@
       },
       "variants": [
         {
-          "sku": "CM-PI500",
+          "sku": "CM-PIB500",
           "label": {
             "en": "500 ml"
           }
         },
         {
-          "sku": "CM-PI1000",
+          "sku": "CM-PIB1000",
           "label": {
             "en": "1000 ml"
           }
         },
         {
-          "sku": "CM-PI3000",
+          "sku": "CM-PIB3000",
           "label": {
             "en": "3000 ml"
           }
@@ -2328,11 +2328,11 @@
           "role": "hero",
           "file": "products/cm-pi-pressure-infusor-series/images/hero.webp",
           "alt": {
-            "en": "Pressure Infuser Bag (CM-PI500)"
+            "en": "Pressure Infuser Bag (CM-PIB500)"
           },
           "sourceType": "catalogue-extracted",
           "modelSkus": [
-            "CM-PI500"
+            "CM-PIB500"
           ],
           "contentHash": "b893c6c4dbc16b28b981a95d84180d293e1b557269b03221c2b314bbe43bfb54"
         },
@@ -2340,11 +2340,11 @@
           "role": "gallery",
           "file": "products/cm-pi-pressure-infusor-series/images/gallery-02.webp",
           "alt": {
-            "en": "Pressure Infuser Bag (CM-PI1000)"
+            "en": "Pressure Infuser Bag (CM-PIB1000)"
           },
           "sourceType": "catalogue-extracted",
           "modelSkus": [
-            "CM-PI1000"
+            "CM-PIB1000"
           ],
           "contentHash": "158b0ed583da9c08ddd70baa25dca65da2af51910c1e1d4bfed022371ddfd1d3"
         },
@@ -2352,11 +2352,11 @@
           "role": "gallery",
           "file": "products/cm-pi-pressure-infusor-series/images/gallery-03.webp",
           "alt": {
-            "en": "Pressure Infuser Bag (CM-PI3000)"
+            "en": "Pressure Infuser Bag (CM-PIB3000)"
           },
           "sourceType": "catalogue-extracted",
           "modelSkus": [
-            "CM-PI3000"
+            "CM-PIB3000"
           ],
           "contentHash": "63dc46cf9f2942c042d3633b8ebbb01c7d071f9c9706f3686eb1cc7f798e8a83"
         }

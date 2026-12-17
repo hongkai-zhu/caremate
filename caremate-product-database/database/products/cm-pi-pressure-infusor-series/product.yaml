@@ -8,13 +8,13 @@ subcategory: pressure-infusors
 name:
   en: Pressure Infuser Bag
 variants:
-- sku: CM-PI500
+- sku: CM-PIB500
   label:
     en: 500 ml
-- sku: CM-PI1000
+- sku: CM-PIB1000
   label:
     en: 1000 ml
-- sku: CM-PI3000
+- sku: CM-PIB3000
   label:
     en: 3000 ml
 description:
@@ -36,23 +36,23 @@ images:
 - role: hero
   file: images/hero.webp
   alt:
-    en: Pressure Infuser Bag (CM-PI500)
+    en: Pressure Infuser Bag (CM-PIB500)
   sourceType: catalogue-extracted
   modelSkus:
-  - CM-PI500
+  - CM-PIB500
 - role: gallery
   file: images/gallery-02.webp
   alt:
-    en: Pressure Infuser Bag (CM-PI1000)
+    en: Pressure Infuser Bag (CM-PIB1000)
   sourceType: catalogue-extracted
   modelSkus:
-  - CM-PI1000
+  - CM-PIB1000
 - role: gallery
   file: images/gallery-03.webp
   alt:
-    en: Pressure Infuser Bag (CM-PI3000)
+    en: Pressure Infuser Bag (CM-PIB3000)
   sourceType: catalogue-extracted
   modelSkus:
-  - CM-PI3000
+  - CM-PIB3000
 editorialNotes: []
 sortOrder: 400

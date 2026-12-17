@@ -7,7 +7,9 @@
     13
   ],
   "textExtraction": "Original PDF text layer, verified against the page layout.",
-  "notes": [],
+  "notes": [
+    "The website uses the updated CM-PIB model numbers. Images remain matched by capacity."
+  ],
   "productId": "cm-pi-pressure-infusor-series",
   "imageSources": [
     {
@@ -32,7 +34,7 @@
         1800
       ],
       "modelSkus": [
-        "CM-PI500"
+        "CM-PIB500"
       ]
     },
     {
@@ -57,7 +59,7 @@
         1360
       ],
       "modelSkus": [
-        "CM-PI1000"
+        "CM-PIB1000"
       ]
     },
     {
@@ -82,7 +84,7 @@
         1800
       ],
       "modelSkus": [
-        "CM-PI3000"
+        "CM-PIB3000"
       ]
     }
   ],
